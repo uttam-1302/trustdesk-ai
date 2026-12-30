@@ -9,3 +9,17 @@ dist/
 .DS_Store
 Thumbs.db
 .vscode/
+
+# Documentation-only repository; the prototype is hosted separately.
+/src/
+/public/
+/index.html
+/package.json
+/package-lock.json
+/vite.config.*
+/tsconfig*.json
+/netlify.toml
+
+# Keep local private backups out of future commits.
+.private/
+backups/

@@ -23,25 +23,25 @@ The survey export covers 19 response entries collected on 30 December 2026; recr
 
 | ID | Participant / Context | Method | Evidence |
 | --- | --- | --- | --- |
-| P01 | Mahima Srivastava — co-founder, edhaaa.com; products, orders and customer communication | WhatsApp | [Four screenshots][research-index] |
-| P02 | Tripti Agarwal; IIM Amritsar PlaceCom coordinator | Phone | [Recording][P02-audio] and [confirmed notes][P02-notes] |
-| P03 | Kishan — founder, kampuscompanion.com; operations reportedly involving 10,000+ students | Phone | [Confirmed notes][P03-notes]; no recording supplied |
+| P01 | **Mahima Srivastava**, co-founder, **edhaaa.com**; products, orders and customer communication | WhatsApp | [Four original screenshots][research-index] |
+| P02 | **Tripti Agarwal**, **IIM Amritsar PlaceCom coordinator** | Phone | [Confirmed notes][P02-notes]; [interview recording][P02-audio] |
+| P03 | **Kishan**, founder, **Kampus Companion**; operations reportedly involving 10,000+ students | Phone | [Confirmed notes][P03-notes]; no recording supplied |
 
 ### Evidence quality
 
 - P01 quotations below preserve screenshot wording; spacing is normalized.
 - P02/P03 summaries are interviewer-confirmed paraphrases of the actual conversations.
 - The recording was supplied, but no independent transcript or timestamp alignment was completed.
-- Interview dates are not established; original screenshot filenames indicate capture dates.
+- Interview dates and durations for P01/P03 are not established; P02 is about 10 minutes, against the brief's roughly 15-minute interview guidance.
 - The platform's 10,000+ reach is reported context, not the number of research participants.
-- Participant names and roles are supplied by the researcher; survey entries are not matched to interviewees.
+- Participant names and roles are provided by the researcher; survey entries are not matched to interviewees.
 
 All **36 answers** remain available in the [interview notes][all-notes].
 Use the [evidence index][research-index] to inspect sources and provenance.
 
 ## 3. Interview Findings
 
-### P01 — Mahima Srivastava, Edhaaa co-founder
+### P01 — Mahima Srivastava, edhaaa.com co-founder
 
 **Workflow:** Product management, customer communication, orders, marketing and vendor coordination.
 **Sources:** [Responsibilities][P01-01], [queries and AI use][P01-02], [review and refunds][P01-03].
@@ -66,7 +66,7 @@ and present the evidence required for a refund beside the recommendation.
 ### P02 — Tripti Agarwal, IIM Amritsar PlaceCom coordinator
 
 **Workflow:** Recruiter coordination, student records, eligibility, scheduling and communication.
-**Sources:** [Approximately 10-minute recording][P02-audio] and [12 confirmed answers][P02-notes].
+**Sources:** [12 confirmed answers][P02-notes] and [original interview recording][P02-audio] (about 10 minutes 7 seconds).
 
 | Reported Need | Interpretation |
 | --- | --- |
@@ -136,9 +136,9 @@ Priority reflects potential consequence and relevance to a first refund workflow
 
 P0 safeguards should remain in scope even if delivery time requires cutting visual polish.
 
-## 6. Assumptions Challenged
+## 6. Assumptions Invalidated
 
-These are product assumptions evaluated against the interviews, not a dated pre-study belief log.
+The applicant confirmed these were beliefs held before the research. Findings changed the product decisions below.
 
 | Assumption | Contrary Evidence | Product Change |
 | --- | --- | --- |
@@ -167,7 +167,7 @@ The [competitive teardown](02_competitive_teardown.md) tests how existing tools 
 ## 8. Survey Findings — 19 Exported Responses
 
 **Questionnaire:** [AI Workflow Trust — User Research](https://forms.gle/FidnrwDDAYg7jGKU9).
-**Collection:** 30 December 2026, 15:51–21:28 IST. This supplied export has **19 entries**, replacing
+**Collection:** 30 December 2026 (IST). This supplied export has **19 entries**, replacing
 the earlier 20+ estimate for this analysis. No additional responses are assumed.
 
 | Finding | Count / Denominator | Share | Interpretation |
@@ -183,8 +183,10 @@ the earlier 20+ estimate for this analysis. No additional responses are assumed.
 | More than three weeks and still using, among work-AI users | 13/18 | 72.2% | Continued use is common; this is not measured cohort retention |
 
 **Denominators:** All 19 entries inform role/preference questions. S10 reports never using AI for work
-but also answers AI-use questions; retain it in raw proof and exclude it from applicable AI-use metrics (n=18).
+but also answers AI-use questions; retain it in the deidentified data and exclude it from applicable AI-use metrics (n=18).
 No structured response cells are empty. Percentages are rounded; interviewees are not added to the total.
+Only 13 entries select clearly relevant role categories; six None of these entries do not establish eligibility
+for the brief's 15+ relevant-survey route. The three reported interviews remain the primary research route.
 
 **Role limitation:** Only 1/19 selects customer support, and that entry is S10. The survey does not
 validate adoption among experienced support leads. Six select student coordination, six None of these,
@@ -195,7 +197,8 @@ Editing/approval and uncertainty indicators each receive 4/19 selections; source
 Free-text S07 describes textbook checking and rewriting; S19 reports repeated review and tracing difficulties;
 S18 reports no complaints. These are respondent accounts, not independently verified product incidents.
 
-Proof: [original ZIP][survey-zip] · [original CSV][survey-raw] · [timestamp-free responses][survey-responses]
+Proof: [original survey ZIP][survey-zip] · [original response CSV][survey-raw]
+· [complete timestamp-free answers][survey-responses] · [selected exact excerpts][survey-excerpts]
 · [all question frequencies][survey-frequencies] · [full analysis and limitations][survey].
 
 ## 9. Limits and Next Validation
@@ -206,8 +209,7 @@ Proof: [original ZIP][survey-zip] · [original CSV][survey-raw] · [timestamp-fr
 - No measured workload, error frequency, financial impact or time-saving baseline is available.
 - Survey entries are heterogeneous and self-reported; the export does not establish unique individuals or cohort retention.
 - P02/P03 wording is approximate; concerns are not counted as verified incident rates.
-- Source assets identify participants. Visible P01 consent covers anonymous responses, not identified publication;
-  permission to publish identified screenshots/audio is not established by the supplied material.
+- Original unmasked screenshots, participant names, the P02 recording and complete survey exports are included at the applicant's request.
 
 Next, test the review flow with representative support operators and strengthen role-specific recruitment.
 Measure correctness, checking/correction time and whether users notice missing facts or conflicts.
@@ -220,9 +222,9 @@ Use comparable cases and the existing workflow as a baseline; set experiment rul
 | --- | --- |
 | P01-01 / P01-02 | [Consent and responsibilities][P01-01] — [Queries and AI use][P01-02] |
 | P01-03 / P01-04 | [AI limits and refund checks][P01-03] — [Closing and survey][P01-04] |
-| P02 | [Tripti Agarwal interview recording][P02-audio] — [Confirmed answers][P02-notes] |
-| P03 | [Confirmed founder answers][P03-notes] |
-| Survey | [Original export][survey-zip] · [19 response entries][survey-responses] · [Complete analysis][survey] |
+| P02 | Tripti Agarwal: [confirmed answers][P02-notes] and [original recording][P02-audio] |
+| P03 | Kishan: [confirmed founder answers][P03-notes] |
+| Survey | [Original ZIP][survey-zip] · [Original CSV][survey-raw] · [Complete analysis][survey] |
 | Source detail | [All 36 answers][all-notes] — [Evidence index][research-index] — [Original filenames and checksums][manifest] |
 
 [P01-01]: assets/research/evidence/p01_edhaaa_founder_01_consent_and_responsibilities.png
@@ -240,3 +242,4 @@ Use comparable cases and the existing workflow as a baseline; set experiment rul
 [survey-raw]: assets/research/survey/ai_workflow_trust_original_responses.csv
 [survey-responses]: assets/research/survey/ai_workflow_trust_anonymized_responses.csv
 [survey-frequencies]: assets/research/survey/ai_workflow_trust_question_frequencies.csv
+[survey-excerpts]: assets/research/survey/survey_free_text_excerpts.md

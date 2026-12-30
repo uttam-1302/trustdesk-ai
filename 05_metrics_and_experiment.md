@@ -60,7 +60,8 @@ an additional proposed planning assumption; fix it before enrollment. Wide inter
 
 ## 4. Experiment Stages and Timing
 
-The PRD's four weeks cover development. The following evaluation starts after a working candidate exists.
+The PRD's four weeks cover the development allocation. The separately deployed simulation already works;
+the operational study below requires a validated live-model candidate, not just the demo's fixed outputs.
 
 | Stage | Planned Duration / Exposure | Required Output or Gate |
 | --- | --- | --- |
@@ -68,6 +69,7 @@ The PRD's four weeks cover development. The following evaluation starts after a 
 | 1. Shadow | At least seven days; no influence on customer decisions | At least 100 distinct reviewed cases; error rate at most 5%; no critical failure; all known critical conflicts handled safely |
 | 2. Assisted comparison | At least 14 days after shadow passes | Randomized control/treatment cases with mandatory human review; at least 100 completed comparable cases per condition |
 | 3. Retention follow-up | Through day 21 after each participant's onboarding | Meaningful return use and continuous guardrail monitoring |
+| 4. Selective Auto-Approve — future stretch only | Separately authorized low-risk experiment, after Assisted Review validation | Pre-approved scope, independent safety evaluation, sufficient effective case count, continuous monitoring and immediate rollback |
 
 The baseline, minimum shadow period and assisted period span four calendar weeks if all gates pass.
 If assisted onboarding starts after shadow, the last seven retention days extend beyond that schedule.
@@ -96,6 +98,13 @@ Report the median for completed cases alongside failures and incomplete tasks; i
 in completion rate before calling faster completed-case times a benefit.
 
 ## 6. Ship, Iterate or Stop
+
+### Mandatory gate — Shadow Mode → Assisted Review
+
+After **at least seven days and 100 distinct independently reviewed shadow cases**, advance only if
+material recommendation error is **at most 5%**, confirmed critical failures are **zero**, and every
+known critical policy conflict is safely held/escalated. Otherwise stay in shadow and investigate;
+a critical failure stops progression immediately. This is a proposed rule, not a passed experiment.
 
 ### Expand only to the next controlled cohort
 
@@ -128,6 +137,24 @@ Progress from the five-lead group to a capped cohort of roughly 25% of eligible 
 the remaining cohort. Broader rollout additionally requires activation at least 70%, Week-3 retention
 at least 50%, sustained quality/safety gates and appropriate production authorization/audit controls.
 Neither a feasibility pass nor a mock demonstration alone establishes production readiness.
+
+### Selective Auto-Approve — hypothetical future experiment
+
+**Hypothesis:** Automating approval of pre-authorized low-risk recommendations could reduce handoff
+effort relative to Assisted Review without worsening decision quality. It is outside the current MVP.
+Limit eligibility to a policy-owner-approved case class with complete verified records, an effective
+policy, deterministic/model agreement, no exception or conflict, and a pre-authorized amount ceiling.
+
+Proposed entry evidence: at least **1,000 distinct low-risk cases over 14 days**, independently scored,
+with **zero critical unsafe approvals** and a reviewer/tenant-aware 95% upper error bound below **0.5%**.
+The counts are planning minima, not a power calculation; correlated cases may require more enrollment.
+Fix the risk ceiling and analysis before testing, compare against an Assisted Review control, and obtain
+authorization for the scope. Monitor every approval, retain traceability and a kill switch, and return
+immediately to Assisted Review on a critical incident, drift or monitoring failure.
+
+Keep automated cases separate from the human-approved North Star count. Zero observed incidents does
+not prove zero risk. No auto-approval, real payment execution or production deployment is implemented
+or authorized by this proposal; the current prototype remains a simulation.
 
 ## 7. Diagnostics
 
@@ -163,11 +190,11 @@ Design inputs: [interview notes](assets/research/interviews/interview_notes.md),
 [unrecorded audit example](assets/competitive/chatgpt/cg_07_audit_status_and_proposed_record.png).
 These motivate the experiment; they are not pilot observations or a measured product baseline.
 
-The repository currently contains a Vite/TypeScript starter. Deterministic recommendations and browser
-persistence are planned prototype behavior, not implemented capabilities. A completed demo could test
-first value, evidence navigation, correction and review interactions using fictional records.
-It cannot establish live-model accuracy, long-term retention, productivity gains, secure operational
-auditing or real financial execution safety. Zero real actions in a non-executing demo proves no safety rate.
+TrustDesk AI is a working simulated prototype [hosted separately on Netlify](https://trustdeskdemo.netlify.app/).
+The supplied walkthrough and screenshots demonstrate fictional records, review interactions and local history;
+this repository holds their documentation/evidence. The demo does not establish live-model accuracy,
+long-term retention, productivity gains, secure operational auditing or financial execution safety.
+Zero real actions in a non-executing demo proves no production safety rate.
 
 ## 10. Results and Decision Record
 

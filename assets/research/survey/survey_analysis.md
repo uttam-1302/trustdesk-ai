@@ -4,26 +4,26 @@ Supporting analysis for [01 - User Research](../../../01_user_research.md).
 
 ## Provenance and Scope
 
-- Supplied export: `AI Workflow Trust - User Research.csv (1).zip` (original punctuation preserved in the manifest).
-- **19 response entries** collected on **30 December 2026, 15:51-21:28 IST**, according to export timestamps.
+- The supplied original survey ZIP and CSV are included as evidence; the CSV retains timestamps and complete free-text answers.
+- **19 response entries** collected on **30 December 2026 (IST)**, according to export timestamps.
 - Nine structured questions and one free-text question; no empty cells. Two free-text entries are NA and one is Ok.
 - IDs S01-S19 preserve source row order. Do not infer 19 verified unique individuals from anonymous entries.
 - No identical complete records were found; recruitment method and interview/survey overlap are unknown.
 - S10 reports never using AI for work but also answers verification, continued-use and time-to-value questions.
-  Retain S10 in original/full distributions and preference questions; exclude it from the applicable AI-use subset (n=18).
+  Retain S10 in full deidentified structured distributions and preference questions; exclude it from the applicable AI-use subset (n=18).
 - Percentages are rounded to one decimal and describe this export only; no population or causal claims.
 
 ## Proof Files
 
 | File | Purpose |
 | --- | --- |
-| [Original export ZIP](ai_workflow_trust_original_export.zip) | Byte-for-byte supplied archive |
-| [Original response CSV](ai_workflow_trust_original_responses.csv) | Unchanged extracted CSV, including timestamps |
-| [Timestamp-free response CSV](ai_workflow_trust_anonymized_responses.csv) | S01-S19 with all answer wording retained |
+| [Original export ZIP](ai_workflow_trust_original_export.zip) | Unchanged archive supplied by the researcher |
+| [Original response CSV](ai_workflow_trust_original_responses.csv) | All 19 source rows, timestamps and complete Q01-Q10 answers |
+| [Timestamp-free response CSV](ai_workflow_trust_anonymized_responses.csv) | S01-S19 with all Q01-Q10 answers; timestamps omitted |
 | [Question frequencies](ai_workflow_trust_question_frequencies.csv) | Counts, cohort denominators and percentages |
 | [Machine-readable summary](ai_workflow_trust_analysis_summary.json) | Derived key metrics and data-quality flags |
 
-The timestamp-free copy is the default reviewer-facing response file. Original files remain available for provenance.
+Original files are linked above. The timestamp-free copy preserves every answer and adds stable respondent IDs; [selected exact excerpts](survey_free_text_excerpts.md) support quick review.
 
 ## Main Findings
 
@@ -160,7 +160,7 @@ All-response tables use n=19. Applicable AI-use tables use n=18 and explicitly e
 
 ## Free-Text Evidence
 
-The following are analyst paraphrases of selected answers, not theme prevalence estimates. Exact text is in the response CSV.
+The following are analyst paraphrases of selected answers, not theme prevalence estimates. Selected exact wording is in [the excerpt file](survey_free_text_excerpts.md); [complete original answers are available in the response CSV](ai_workflow_trust_original_responses.csv).
 
 | Respondent | Reported Experience | Product Implication |
 | --- | --- | --- |
@@ -186,3 +186,5 @@ The following are analyst paraphrases of selected answers, not theme prevalence 
 Role diversity, unknown recruitment, self-report, leading/fixed response choices and the S10 inconsistency limit inference.
 No response proves an actual refund, error incident, financial loss or product improvement. Do not add the three interviewees to the survey denominator.
 Validate the focused refund-review workflow with actual support leads, then use the [experiment plan](../../../05_metrics_and_experiment.md).
+
+Eligibility: 13 entries select role categories clearly consistent with the assignment; six select None of these. The 19-entry total is not a claim of 19 eligible structured-survey participants.

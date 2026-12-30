@@ -8,7 +8,7 @@ Sources: [research evidence index](../evidence_index.md) and [asset manifest](..
 
 ## P01
 
-**Participant:** Mahima Srivastava — co-founder, edhaaa.com
+**Participant:** P01 - Mahima Srivastava, co-founder, edhaaa.com
 
 **Q1. What are the major responsibilities you handle daily?**
 
@@ -52,7 +52,7 @@ The participant did not identify a particular model or product in this answer.
 
 ## P02
 
-**Participant:** Tripti Agarwal — IIM Amritsar PlaceCom coordinator
+**Participant:** P02 - Tripti Agarwal, PlaceCom coordinator, IIM Amritsar
 
 **Q1. What are your major responsibilities as a PlaceCom coordinator?**
 
@@ -110,7 +110,7 @@ No specific discontinued tool or confirmed abandonment event was identified in t
 
 ## P03
 
-**Participant:** Kishan — founder, kampuscompanion.com
+**Participant:** P03 - Kishan, founder, Kampus Companion
 
 **Q1. How do you manage operations involving more than 10,000 students?**
 

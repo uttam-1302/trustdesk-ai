@@ -1,8 +1,11 @@
 # TrustDesk AI
 
-An evidence-first AI assistant for customer support refund decisions, built for the AntBox Product Intern assignment.
+An evidence-first simulated AI assistant for customer support refund decisions, built for the AntBox Product Intern assignment.
 
 **Live Demo:** [Open TrustDesk AI](https://trustdeskdemo.netlify.app/)
+
+**Repository:** [Assignment documentation and research evidence](https://github.com/uttam-1302/trustdesk-ai).
+The working prototype is developed separately and hosted on Netlify. This repository does not build or deploy it.
 
 ## Problem Statement
 
@@ -13,16 +16,11 @@ Customer support teams need reliable recommendations without losing human contro
 
 TrustDesk AI combines AI-assisted recommendations, evidence verification, policy validation and human approval into a transparent refund decision workflow.
 
-## Key Features
+## Three Core MVP Features
 
-- Evidence-backed AI recommendations
-- Clickable policy citations
-- Conflicting policy detection
-- Missing information identification
-- Refund calculation validation
-- Human-in-the-loop approval
-- AI recommendation correction
-- Transparent decision history
+1. **Evidence-backed recommendations:** Inspect policy citations, payment records and refund calculations.
+2. **Conflict detection and human review:** Resolve missing evidence, compare policies and correct recommendations.
+3. **Approval and audit trail:** Explicitly review the current decision and retain correction/approval history.
 
 ## How It Works
 
@@ -45,27 +43,32 @@ TrustDesk AI combines AI-assisted recommendations, evidence verification, policy
 
 ## Product Documentation
 
-- [01 — User Research and Survey Findings](01_user_research.md)
-- [02 — Competitive Teardown](02_competitive_teardown.md)
-- [03 — Product Requirements and Strategy](03_prd_and_strategy.md)
-- [04 — Usability Evaluation and Iteration](04_usability_and_iteration.md)
-- [05 — Metrics and Experiment Design](05_metrics_and_experiment.md)
+| Deliverable | Review Focus |
+| --- | --- |
+| [01 — User Research](01_user_research.md) | Three reported interviews, 19 survey entries, pain points and invalidated assumptions |
+| [02 — Competitive Teardown](02_competitive_teardown.md) | Two tasks across three tools; 17 genuine screenshots |
+| [03 — PRD and Strategy](03_prd_and_strategy.md) | Three features, four cuts, four-week sprint and failure matrix |
+| [04 — Usability and Iteration](04_usability_and_iteration.md) — optional stretch | Reported reviews and 12 screenshots; implementation/retests remain pending |
+| [05 — Metrics and Experiment](05_metrics_and_experiment.md) | Proposed metrics, Shadow → Assisted gate and staged rollout |
 
 Supporting evidence:
 
-- [Interview Evidence](assets/research/evidence_index.md) and [Full Interview Notes](assets/research/interviews/interview_notes.md)
-- [Survey Results and Original Export](assets/research/survey/survey_analysis.md) — 19 response entries
+- [Interview Evidence](assets/research/evidence_index.md) and [Interview Notes](assets/research/interviews/interview_notes.md)
+- [Survey Results](assets/research/survey/survey_analysis.md) — 19 entries, complete answers and analysis
+- [Original Survey ZIP](assets/research/survey/ai_workflow_trust_original_export.zip) and [Response CSV](assets/research/survey/ai_workflow_trust_original_responses.csv)
+- [Tripti Agarwal's Interview Recording](assets/research/interviews/p02_tripti_agarwal_iim_amritsar_placecom_interview.wav)
 - [Competitive Screenshots](assets/competitive/evidence_index.md)
 - [Usability Screenshots](assets/usability/evidence_index.md)
 - [Evidence Manifest](assets/evidence_manifest.csv) — original filenames and checksums
+- [Original Assignment Coverage Review](assets/review/assignment_checklist.md)
 
 ## Prototype Limitations
 
 TrustDesk AI is a simulated prototype using fictional customer records and browser-local decision history.
 It does not execute actual financial transactions. Local history is not a secure or tamper-proof audit system.
 
-This checkout contains the assignment documentation and a Vite/TypeScript starter; the deployed prototype's source has not been added here.
-Usability fixes and post-fix verification remain pending in the iteration report.
+Research evidence includes named interview notes, original WhatsApp screenshots, the supplied interview recording and original survey exports.
+Usability fixes and post-fix verification remain pending. Proposed experiment thresholds are not measured results.
 
 ## Author
 

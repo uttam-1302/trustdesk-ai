@@ -4,8 +4,6 @@
   "no_prior_work_ai_use_ids": [
     "S10"
   ],
-  "collection_start": "2026-12-30T15:51:45+05:30",
-  "collection_end": "2026-12-30T21:28:41+05:30",
   "missing_per_question": {
     "Q01": 0,
     "Q02": 0,
@@ -66,5 +64,10 @@
       "denominator": 18,
       "percentage": 72.2
     }
-  }
+  },
+  "collection_date": "2026-12-30",
+  "timezone": "Asia/Calcutta",
+  "public_data_scope": "Original survey ZIP and CSV are included at the applicant's request. The respondent-ID copy includes all Q01-Q10 answers and omits timestamps; original timestamps remain in the original CSV.",
+  "clearly_relevant_role_entries": 13,
+  "role_eligibility_not_established_entries": 6
 }

@@ -32,8 +32,8 @@ Participant IDs remain consistent with [01 — User Research](01_user_research.m
 
 | ID | Participant | Relevant Perspective | Available Feedback |
 | --- | --- | --- | --- |
-| P01 | Mahima Srivastava — Edhaaa.com co-founder | Customer requests, refund checks and e-commerce operations | Broadly aligned with the walkthrough, according to the applicant |
-| P03 | Kishan — Kampus Companion founder | Student-facing operations and verification; reported 10,000+ student reach | Broadly aligned with the walkthrough, according to the applicant |
+| P01 | Mahima Srivastava, co-founder, edhaaa.com | Customer requests, refund checks and e-commerce operations | Broadly aligned with the walkthrough, according to the applicant |
+| P03 | Kishan, founder, Kampus Companion | Student-facing operations and verification; reported 10,000+ student reach | Broadly aligned with the walkthrough, according to the applicant |
 
 The supplied draft labels the second founder P02; this document uses P03 to avoid confusing that founder
 with the placement coordinator in the research document. No prototype-review claim is added for the coordinator.
@@ -106,7 +106,7 @@ For a fast transition, use a genuine regression test or recording rather than st
 
 **This update:** Documentation and evidence organization only. Application files were not changed.
 No application build, UI regression run, new deployment or implementation commit is claimed.
-The local workspace contains the starter, so it is not treated as the deployed six-scenario source.
+This repository holds documentation and evidence; the six-scenario prototype is developed and hosted separately.
 
 ## 6. Post-Fix Verification Plan
 

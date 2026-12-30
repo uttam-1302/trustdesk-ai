@@ -1,0 +1,8 @@
+# Keep evidence-manifest hashes portable across Windows and GitHub checkouts.
+* text=auto eol=lf
+*.png -text
+*.jpg -text
+*.jpeg -text
+*.wav -text
+*.zip -text
+research/survey/ai_workflow_trust_original_responses.csv -text

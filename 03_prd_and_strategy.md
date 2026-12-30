@@ -1,6 +1,6 @@
 # 03 — PRD and Strategy
 
-**Product:** TrustDesk AI | **Owner:** Buxi Uttam Sinha | **Status:** Proposed MVP, not implemented
+**Product:** TrustDesk AI | **Owner:** Buxi Uttam Sinha | **Status:** MVP strategy with a separately deployed simulated prototype
 **Planning constraint:** Four weeks; one AI engineer and one full-stack engineer.
 
 ## 1. Problem, Persona and Outcome
@@ -139,7 +139,8 @@ Approved records human approval of a revision; it never means a payment was proc
 
 ## 7. Four-Week Delivery Plan
 
-This is a proposed resource allocation; the deliverable is the prototype and reviewed test cases.
+This is the proposed four-week engineering allocation. A working simulated prototype is already hosted
+separately on Netlify; the plan is not a claim that every production acceptance check has been verified.
 
 | Week | AI Engineer | Full-Stack Engineer | Exit Check |
 | --- | --- | --- | --- |
@@ -175,9 +176,9 @@ Fixtures demonstrate interaction/rule behavior, not live-model accuracy or actua
 
 ## 9. Implementation Boundaries and Acceptance
 
-The repository currently contains Vite, TypeScript and plain CSS only.
-React/Tailwind are proposed UI choices; optional motion follows the working core flow.
-Use fictional records, deterministic recommendations and localStorage for the assignment demonstration.
+The [working Netlify prototype](https://trustdeskdemo.netlify.app/) is developed and hosted separately.
+This repository contains documentation and research evidence, not its application or deployment files.
+The demo uses fictional records, simulated recommendations and browser-local decision history.
 
 Store case and source IDs/versions, recommendation revision, currency/amount, validation outcomes,
 reviewer/reason, decision status and event timestamps. No credentials or real customer data belong in the demo.
@@ -186,7 +187,8 @@ Browser role labels are not authorization; production needs authenticated server
 The prototype is ready for review when all three features work, evidence links resolve, critical gaps
 block approval, corrections preserve history, reapproval is required, duplicate clicks are safe,
 storage failures are explicit, and keyboard review works. Report observed onboarding/usability results.
-Deployment/repository links are release deliverables, not existing capabilities.
+Public prototype and repository links are available in the README. The supplied walkthrough supports
+the demonstrated settled states; unresolved UX fixes and retests remain explicit in [04](04_usability_and_iteration.md).
 
 Evidence: [research sources](assets/research/evidence_index.md) ·
 [competitor gallery](assets/competitive/evidence_index.md) — [source manifest](assets/evidence_manifest.csv).
