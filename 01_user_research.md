@@ -2,7 +2,7 @@
 
 **Project:** TrustDesk AI | **Researcher:** Buxi Uttam Sinha | **Updated:** 31 December 2026
 
-**Evidence:** Three interviews, four founder screenshots, one call recording and **19 survey responses**.
+**Evidence:** Three interviews, four founder screenshots, one privately retained call recording and **19 survey responses**.
 Survey proof and complete question-level results are available in the [survey analysis][survey].
 
 ## 1. Main Finding
@@ -24,17 +24,18 @@ The survey export covers 19 response entries collected on 30 December 2026; recr
 | ID | Participant / Context | Method | Evidence |
 | --- | --- | --- | --- |
 | P01 | **Mahima Srivastava**, co-founder, **edhaaa.com**; products, orders and customer communication | WhatsApp | [Four original screenshots][research-index] |
-| P02 | **Tripti Agarwal**, **IIM Amritsar PlaceCom coordinator** | Phone | [Confirmed notes][P02-notes]; [interview recording][P02-audio] |
+| P02 | **Tripti Agarwal — IIM PlaceCom Coordinator** | Phone | [Confirmed notes][P02-notes]; original recording retained privately |
 | P03 | **Kishan**, founder, **Kampus Companion**; operations reportedly involving 10,000+ students | Phone | [Confirmed notes][P03-notes]; no recording supplied |
 
 ### Evidence quality
 
 - P01 quotations below preserve screenshot wording; spacing is normalized.
 - P02/P03 summaries are interviewer-confirmed paraphrases of the actual conversations.
-- The recording was supplied, but no independent transcript or timestamp alignment was completed.
+- The P02 recording is retained privately; no independent transcript or timestamp alignment was completed.
 - Interview dates and durations for P01/P03 are not established; P02 is about 10 minutes, against the brief's roughly 15-minute interview guidance.
 - The platform's 10,000+ reach is reported context, not the number of research participants.
 - Participant names and roles are provided by the researcher; survey entries are not matched to interviewees.
+- The applicant confirms consent for retaining both founders' names, businesses and original screenshots.
 
 All **36 answers** remain available in the [interview notes][all-notes].
 Use the [evidence index][research-index] to inspect sources and provenance.
@@ -63,10 +64,11 @@ Variable workload was reported without a numeric daily time estimate.
 **Design implication:** Supply business context, distinguish simple queries from exceptions,
 and present the evidence required for a refund beside the recommendation.
 
-### P02 — Tripti Agarwal, IIM Amritsar PlaceCom coordinator
+### P02 — Tripti Agarwal — IIM PlaceCom Coordinator
 
 **Workflow:** Recruiter coordination, student records, eligibility, scheduling and communication.
-**Sources:** [12 confirmed answers][P02-notes] and [original interview recording][P02-audio] (about 10 minutes 7 seconds).
+**Source:** [12 confirmed answers][P02-notes]; the original call is about 10 minutes 7 seconds.
+The original recording is retained privately and can be provided upon request, subject to participant consent.
 
 | Reported Need | Interpretation |
 | --- | --- |
@@ -209,7 +211,7 @@ Proof: [original survey ZIP][survey-zip] · [original response CSV][survey-raw]
 - No measured workload, error frequency, financial impact or time-saving baseline is available.
 - Survey entries are heterogeneous and self-reported; the export does not establish unique individuals or cohort retention.
 - P02/P03 wording is approximate; concerns are not counted as verified incident rates.
-- Original unmasked screenshots, participant names, the P02 recording and complete survey exports are included at the applicant's request.
+- Original founder screenshots, names and survey evidence remain public; the P02 recording is retained privately.
 
 Next, test the review flow with representative support operators and strengthen role-specific recruitment.
 Measure correctness, checking/correction time and whether users notice missing facts or conflicts.
@@ -222,7 +224,7 @@ Use comparable cases and the existing workflow as a baseline; set experiment rul
 | --- | --- |
 | P01-01 / P01-02 | [Consent and responsibilities][P01-01] — [Queries and AI use][P01-02] |
 | P01-03 / P01-04 | [AI limits and refund checks][P01-03] — [Closing and survey][P01-04] |
-| P02 | Tripti Agarwal: [confirmed answers][P02-notes] and [original recording][P02-audio] |
+| P02 | Tripti Agarwal — IIM PlaceCom Coordinator: [confirmed answers][P02-notes]; recording available upon request, subject to participant consent |
 | P03 | Kishan: [confirmed founder answers][P03-notes] |
 | Survey | [Original ZIP][survey-zip] · [Original CSV][survey-raw] · [Complete analysis][survey] |
 | Source detail | [All 36 answers][all-notes] — [Evidence index][research-index] — [Original filenames and checksums][manifest] |
@@ -231,7 +233,6 @@ Use comparable cases and the existing workflow as a baseline; set experiment rul
 [P01-02]: assets/research/evidence/p01_edhaaa_founder_02_customer_queries_and_ai_usage.png
 [P01-03]: assets/research/evidence/p01_edhaaa_founder_03_ai_limitations_and_refund_checks.png
 [P01-04]: assets/research/evidence/p01_edhaaa_founder_04_interview_closing_and_survey.png
-[P02-audio]: assets/research/interviews/p02_tripti_agarwal_iim_amritsar_placecom_interview.wav
 [P02-notes]: assets/research/interviews/interview_notes.md#p02
 [P03-notes]: assets/research/interviews/interview_notes.md#p03
 [all-notes]: assets/research/interviews/interview_notes.md

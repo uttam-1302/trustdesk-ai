@@ -3,7 +3,9 @@
 Supporting gallery for [04 — Usability Testing and Iteration](../../04_usability_and_iteration.md).
 
 **Sources:** Original 12 captures from `TrustDesk_MD04_Proof_and_Iteration.zip` and four separately supplied after/reset JPEGs, added 31 December 2026 (IST).
-These are supplied AI-assisted browser captures of fictional demo records, not participant-session photos.
+These supplied browser captures show fictional demo records, not participant-session photos.
+The project author confirms completed human manual verification, supported by the AI-assisted desktop functional walkthrough.
+The confirmed checks cover all six scenarios, ticket reset without infinite loading or observed duplicate analysis events, explicit approval, decision history and direct-ticket refresh.
 All 16 JPEGs are unchanged. Some cases were reset; the captures are not one continuous session.
 Original names and checksums are recorded in the [manifest](../evidence_manifest.csv).
 
@@ -62,23 +64,24 @@ the capture alone does not establish timing, implementation cause or an unsafe a
 
 ![UT-11 - NS-1042 shows Requested $110, approved $100, discount $20 and excluded shipping $10](11-requested-amount-after.jpg)
 
-The requested, paid and approved amounts now have distinct labels. The first-result banner is application-reported timing.
+The requested, paid and approved amounts now have distinct labels, confirmed in human manual verification. The first-result banner is application-reported timing.
 
 ## UT-13 - Approval status after iteration
 
 ![UT-13 - NS-1110 Version 2 at $65 is marked Recommendation approved, with a no-payment footer](13-approval-status-after.jpg)
 
-The header, ticket card and human-approval summary agree. This shows the approved state, not the confirmation interaction.
+The header, ticket card and human-approval summary agree. The author confirms corrected terminology and required explicit approval; the image shows the resulting approved state.
 
 ## UT-15 - Corrected state after iteration
 
 ![UT-15 - NS-1110 Version 2 consistently shows $65, the $15 discount, excluded shipping and reviewer reason](15-update-state-after.jpg)
 
-The saved correction is coherent and still awaits approval. The still image does not establish atomic transition behavior.
+The saved correction is coherent and still awaits approval. The author confirms $65 matches policy and original/corrected recommendations remain in history; this image supports the settled state.
 
 ## UT-17 - Reset-labelled retest capture
 
 ![UT-17 - NS-1110 returns to Version 1 with the $80 mismatch warning, $65 policy check and locked approval](17-reset-retest.jpg)
 
-The mismatch is blocked in this captured state. NS-1042 remains approved, so the image does not establish a complete demo reset,
-history clearing or a continuous replay of the other captures. Independent interaction and human retests remain pending.
+The author confirms ticket reset completes without infinite loading; duplicate analysis events were not observed in the reset retest.
+This capture supports NS-1110 returning to the blocked Version 1 state. NS-1042 remains approved, so no global clearing of every ticket/history is claimed.
+Completed manual functional verification is distinct from independent external usability testing or comprehensive automated regression testing; neither is claimed.

@@ -23,3 +23,10 @@ Thumbs.db
 # Keep local private backups out of future commits.
 .private/
 backups/
+
+# Interview recordings stay private.
+/assets/research/interviews/*.wav
+/assets/research/interviews/*.mp3
+/assets/research/interviews/*.m4a
+/assets/research/interviews/*.ogg
+/assets/research/interviews/*.flac

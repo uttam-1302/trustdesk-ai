@@ -1,152 +1,123 @@
-# 04 — Usability Testing and Iteration
+# 04 — Usability Evaluation and Iteration
 
-**Product:** TrustDesk AI | **Prepared by:** Buxi Uttam Sinha | **Review date:** 31 December 2026 (IST)
+**Product:** TrustDesk AI | **Author:** Buxi Uttam Sinha | **Updated:** 31 December 2026 (IST)
 
-**Reported prototype:** [trustdeskdemo.netlify.app](https://trustdeskdemo.netlify.app/)
+**Prototype:** [trustdeskdemo.netlify.app](https://trustdeskdemo.netlify.app/)
 
-**Status:** Supplied walkthrough report and **16 screenshots** reviewed, including four new after/reset captures.
-The new images show revised labels, a coherent corrected state and approval; independent regression and human retests remain pending.
+**Status:** Human manual functional verification of the updated prototype is complete, as confirmed by the project author.
+It is supported by the AI-assisted desktop functional walkthrough and **16 original screenshots**, including four after/reset captures.
 
-## 1. Objective and Evidence
+## 1. Objective and Method
 
-Evaluate whether a support lead can inspect evidence, distinguish amounts, recognize blocked decisions,
-correct an incorrect recommendation and understand what was approved.
+Check whether a support lead can inspect sources, distinguish refund amounts, resolve blocked cases,
+correct a recommendation, approve explicitly and understand decision history.
 
-This document summarizes the supplied review report and screenshots. It does not claim a fresh live-browser
-walkthrough or independent human task study during this documentation update.
-
-| Evidence Type | Available Record | Interpretation Boundary |
+| Evidence | Available Record | Scope |
 | --- | --- | --- |
-| Expert/functional walkthrough | Supplied report describes an AI-assisted desktop-browser walkthrough of fictional cases | Reported interactions are distinct from what a still image independently proves |
-| Interface evidence | Sixteen original JPEGs in [the gallery][gallery] | Captures show interface states, not individual participant sessions |
-| Human review | Applicant reports two founders viewed the prototype and gave broadly consistent feedback | No individual task logs, timings, ratings or verbatim quotations supplied |
-| Iteration evidence | Three after-images and one reset-labelled capture supplied | Visible changes are documented; still images do not establish transition behavior or a complete regression pass |
+| Human manual verification | The project author confirms the completed outcomes in section 3 | Functional checks of the updated prototype; no independent external study claimed |
+| AI-assisted functional walkthrough | Supplied desktop-browser report using fictional demo cases | Supports interface and workflow inspection |
+| Visual evidence | [16 unchanged JPEGs][gallery], including UT-11, UT-13, UT-15 and UT-17 | Screenshots support visible states; interaction outcomes also rely on the author's confirmation |
+| Founder feedback | Two broad founder reviews reported by the applicant | No task logs, timings, ratings or participant quotations supplied |
 
-The original 12 screenshots came from `TrustDesk_MD04_Proof_and_Iteration.zip`; four additional JPEGs
-were supplied separately. All are unchanged in `assets/usability/`; the [manifest](assets/evidence_manifest.csv) records filenames and checksums.
-Some cases were reset; the images do not represent one continuous participant session.
+The original 12 images came from `TrustDesk_MD04_Proof_and_Iteration.zip`; four after/reset images were supplied separately.
+All original filenames and checksums are in the [evidence manifest](assets/evidence_manifest.csv).
+The captures include resets and do not represent one continuous participant session.
 
-## 2. Reported Human Review
+## 2. Founder Review Context
 
-Participant IDs remain consistent with [01 — User Research](01_user_research.md).
+Participant IDs match [01 — User Research](01_user_research.md). Founder identification is retained with confirmed consent.
 
-| ID | Participant | Relevant Perspective | Available Feedback |
+| ID | Participant | Relevant Perspective | Recorded Feedback |
 | --- | --- | --- | --- |
-| P01 | Mahima Srivastava, co-founder, edhaaa.com | Customer requests, refund checks and e-commerce operations | Broadly aligned with the walkthrough, according to the applicant |
-| P03 | Kishan, founder, Kampus Companion | Student-facing operations and verification; reported 10,000+ student reach | Broadly aligned with the walkthrough, according to the applicant |
+| P01 | Mahima Srivastava, co-founder, edhaaa.com | Customer communication, refund checks and e-commerce operations | Broadly consistent with walkthrough findings, according to the applicant |
+| P03 | Kishan, founder, Kampus Companion | Student operations, payments and verification | Broadly consistent with walkthrough findings, according to the applicant |
 
-The supplied draft labels the second founder P02; this document uses P03 to avoid confusing that founder
-with the placement coordinator in the research document. No prototype-review claim is added for the coordinator.
+These founder reviews are separate from the author's completed manual functional verification.
+No specific quotation, issue discovery, timed task or preference is attributed to either founder without a record.
+The discovery interviews remain research evidence rather than usability-session transcripts.
 
-Neither founder is credited with identifying a specific issue or independently completing a task.
-The discovery interviews are separate evidence and do not substitute for usability-session records.
+## 3. Completed Manual Verification
 
-**Analysis:** These perspectives support further investigation of review clarity and accountability.
-They do not establish task success rates, measured time savings or which change either person preferred.
+The project author confirms the following outcomes on the updated prototype, in addition to the AI-assisted walkthrough.
+No new test session count, duration or quantitative usability score is inferred.
 
-## 3. Scenario Results and Interpretation
+| Check | Verified Outcome | Supporting Evidence |
+| --- | --- | --- |
+| Ticket reset | Reset completes without infinite loading | Author-confirmed reset retest; [UT-17] shows the restored blocked Version 1 state |
+| Duplicate analysis events | Duplicate analysis events were not observed in the reset retest | Author-confirmed interaction result; [UT-17] is supporting state evidence, not an event log |
+| Amount labels | Requested and recommended refund amounts are clearly differentiated | [UT-11]: requested/paid $110 versus the $100 approved recommendation |
+| Approval terminology | Approval labels now describe the recommendation/decision, with no payment claim | [UT-13]: Recommendation approved, Approved decision amount and no-payment footer |
+| Corrected calculation | The corrected $65 recommendation matches the policy calculation | [UT-15]: $80 product price minus $15 discount; $5 original shipping excluded |
+| Decision history | Original and corrected recommendations are preserved | [UT-09] and [UT-15]: original $80 retained with the $65 correction and reason |
+| Human approval | Explicit human approval is required for the current recommendation | Author-confirmed interaction; [UT-15] awaits approval and [UT-13] shows the approved state |
+| Scenario coverage | All six demo scenarios reach their expected review states | Author-confirmed manual verification; scenario details below |
+| Direct navigation | Direct ticket URLs work after refreshing | Author-confirmed navigation check; screenshots do not independently demonstrate refresh behavior |
 
-| Scenario | Screenshot-Supported State | Supplied Walkthrough Outcome | Evidence |
+**Interpretation:** The reported reset/loading issue was not reproduced in the completed retest,
+and no duplicate analysis events were observed in that retest. This is scoped functional verification,
+not a guarantee about every possible interaction or a comprehensive automated regression suite.
+
+## 4. Six-Scenario Review
+
+| Scenario | Expected Review Outcome Verified | Evidence |
+| --- | --- | --- |
+| NS-1042 — standard refund | $100 recommendation; $110 requested/paid; explicit review and decision approval | Author confirmation; [UT-01], [UT-02], [UT-11] |
+| NS-1087 — conflicting policies | Approval blocked while policy authority is unresolved; prepared v2.1 clarification produces $0, Version 2 | Author confirmation; [UT-03], [UT-04] |
+| NS-1091 — missing payment | Approval blocked without payment evidence; prepared payment record produces the $75 revision | Author confirmation; [UT-05], [UT-06] |
+| NS-1110 — incorrect calculation | $80 proposal blocked; corrected $65 Version 2 retained with history and explicit approval | Author confirmation; [UT-07], [UT-09], [UT-15], [UT-13], [UT-17] |
+| NS-1095 — vague request | Expected review state reached, with clarification and human review required before a supported decision | Author-confirmed manual check; no dedicated open-ticket capture supplied |
+| NS-1102 — slow analysis | Analysis reaches its expected review state | Author-confirmed manual check; no measured latency or dedicated open-ticket capture supplied |
+
+The NS-1042 banner reports **1.9 seconds** for one run [UT-01]. This application-reported value is not a timed human task or general activation result.
+The original walkthrough cancelled the NS-1110 approval modal; the later [UT-13] shows an approved $65 Version 2.
+The author now confirms explicit approval behavior; still images alone do not establish the confirmation interaction.
+
+## 5. Findings and Before/After Iteration
+
+These findings come from interface inspection and the supplied walkthrough. They are not invented participant quotes.
+
+| Finding | Before | After / Verification | Product Effect |
 | --- | --- | --- | --- |
-| NS-1042 — standard refund | $120 − $20 = $100; $10 shipping excluded; $110 requested/paid; later Recommendation approved | Original walkthrough reports source inspection and approval; new capture clarifies labels | [UT-01], [UT-02], [UT-11], [UT-12] |
-| NS-1087 — conflicting policy | Initially blocked for 14-/30-day disagreement; effective v2.1 later produces $0, Version 2 | Reported pass after prepared fictional policy-owner clarification | [UT-03], [UT-04] |
-| NS-1091 — missing payment | Initially blocked with payment unavailable; later $80 − $5 = $75, Version 2 | Reported pass after adding a prepared fictional payment record | [UT-05], [UT-06] |
-| NS-1110 — incorrect proposal | $80 blocked; corrected $65 Version 2 awaits review, then appears approved; reset-labelled capture returns to blocked Version 1 | New captures extend the original walkthrough with corrected, approved and reset states | [UT-07], [UT-15], [UT-13], [UT-17] |
+| UX-01 / P1 — correction consistency | [UT-14] shows old $80 content beside a Version 2 header and $65 rule check | [UT-15] shows a coherent $65 Version 2, calculation, reason and review state; author confirms the corrected amount matches policy | Makes the current decision easier to inspect |
+| UX-02 / P2 — amount labels | [UT-01] lists $110 without a Requested label beside a $100 recommendation | [UT-11] clearly labels requested/paid $110 and approved $100; manually verified | Separates customer demand, payment and decision amounts |
+| UX-03 / P2 — approval wording | [UT-12] says Refund approved despite no payment being made | [UT-13] uses Recommendation approved and an explicit no-payment footer; manually verified | Clarifies decision approval versus financial execution |
+| Reset retest | Corrected [UT-15] and approved [UT-13] states need a reliable return to the initial case | [UT-17] supports the initial mismatch state; author confirms reset completes without infinite loading or observed duplicate analysis events | Supports repeatable demo review |
 
-The NS-1042 banner reports **1.9 seconds** for that run [UT-01]. This is application-reported timing,
-not a first-time participant measurement or evidence that the activation target was generally achieved.
+**Analysis:** The updated labels resolve the documented wording ambiguity, while the corrected state exposes
+both calculation and revision history. Completed human manual verification adds interaction evidence to the screenshots.
+UT-17 shows NS-1110 restored to Version 1 with $80 flagged against $65 and approval locked; another ticket remains approved.
+It supports ticket reset, not a claim that every ticket or all decision history was cleared globally.
 
-The report describes a mandatory approval checkbox and an NS-1110 approval modal showing $65/Version 2.
-Those modal states are not among the 16 captures, so their behavior remains report-only.
-The original walkthrough cancelled NS-1110 approval; the later [UT-13] separately shows the $65 Version 2 approved.
+### Acceptance Boundaries
 
-The visible audit history retains the $80-to-$65 correction and rationale, and explicitly says it is
-browser-local and not secure or tamper-proof [UT-09]. Reload persistence was not established by these images.
+- Keep the current recommendation, rule check, calculation, rationale and approved revision consistent.
+- Preserve original values and correction reasons rather than overwrite decision history.
+- Require explicit approval and keep unresolved critical conflicts or missing evidence blocked.
+- Keep recommendation approval distinct from actual payment; this prototype never transfers funds.
 
-**Analysis:** The later captures show clearer amount/status labels and agreement across the settled corrected state.
-They do not establish correct handler enforcement, authenticated policy verification or real payment safety.
+## 6. Visual Evidence Quick Access
 
-## 4. Prioritized Usability Findings
+| Capture | What to Inspect |
+| --- | --- |
+| [UT-11 — Requested amount after][UT-11] | Requested/paid $110 and approved $100 with discount/shipping breakdown |
+| [UT-13 — Approval status after][UT-13] | Approved $65 Version 2, revised terminology and no-payment footer |
+| [UT-15 — Update state after][UT-15] | Consistent $65 correction, original $80, reviewer reason and approval still required |
+| [UT-17 — Reset retest][UT-17] | Reset NS-1110 at Version 1, mismatch warning and locked approval |
 
-These findings come from interface inspection and the supplied walkthrough, not attributed participant quotes.
+Open [the complete 16-image gallery][gallery] for all before/after, citation, conflict, missing-data and history evidence.
+All four new captures support the completed verification record without substituting images for event logs.
 
-| ID / Priority | Original Observation | User Impact | Iteration Evidence |
-| --- | --- | --- | --- |
-| UX-01 / P1 | Version 2 and the $65 rule check appear beside fading $80 recommendation content in a transition capture [UT-14] | Inconsistent visible evidence can undermine confidence during review | [UT-15] shows coherent $65 Version 2 content; atomic updates still need regression testing |
-| UX-02 / P2 | The ticket card shows $110 without a visible Requested label, while the recommendation is $100 [UT-01] | Requested, paid and refundable amounts may be confused | [UT-11] adds Requested and distinguishes requested/paid $110 from approved $100 |
-| UX-03 / P2 | Approved badge says Refund approved, while the footer says no payment was made [UT-12] | A quick scan could mistake decision approval for money movement | [UT-13] uses Recommendation approved and Approved decision amount; the footer says no payment was made |
+## 7. Scope and Limits
 
-P1 indicates meaningful risk to understanding a consequential workflow; P2 indicates clarity friction.
-No actual participant confusion, incorrect settled amount or unsafe approval is demonstrated.
-The transition screenshot shows a content mismatch; it does not establish the code-level root cause.
+This is **human manual verification supported by an AI-assisted functional walkthrough**.
+It is not independent external usability testing, a measured usability study or comprehensive automated regression testing.
+No participant quotations, test durations, ratings, additional sessions or measured error rates are invented.
+Broader accessibility/mobile coverage, failure injection and exhaustive concurrency testing are outside the confirmed checks.
 
-### UX-01 — Highest-priority acceptance condition
-
-After correction, the recommendation, rule check, calculation, rationale, Version 2 and approval modal
-must agree on $65, while preserving the original $80 in history. Keep approval unavailable during an
-unfinished update and after validation/save failure. Revalidate the current revision before confirmation.
-Apply the same consistency to missing-payment recovery and policy clarification.
-
-### UX-02 and UX-03 — Clarity acceptance conditions
-
-For NS-1042, show **Requested $110**, **Total paid $110** and **Recommended $100** with distinct labels.
-Approval status must describe the reviewed recommendation, with an explicit no-payment demo notice.
-Preserve recorded historical values, reviewer details and timestamps.
-
-## 5. Before/After Changelog
-
-| Issue | Before | After | Assessment |
-| --- | --- | --- | --- |
-| UX-01 | [Transition mismatch][UT-14] | [Coherent corrected state][UT-15] | $65, Version 2, discount, rationale and review readiness agree in the captured state; transition timing remains untested |
-| UX-02 | [Unlabelled list amount][UT-01] | [Requested amount labelled][UT-11] | Requested/paid $110 is distinguishable from the approved $100 |
-| UX-03 | [Ambiguous approval badge][UT-12] | [Recommendation approved][UT-13] | Header, ticket card and footer describe decision approval; no payment is claimed |
-| Reset check | [Corrected][UT-15] / [approved][UT-13] Version 2 | [Reset-labelled capture][UT-17] | NS-1110 shows Version 1, $80 mismatch and locked approval again; reset scope and history clearing are not established |
-
-**Iteration analysis:** The screenshots address the two wording issues and show a consistent settled correction.
-A still image cannot show whether outdated content briefly appears during saving. [UT-17] supports the restored
-blocked state for NS-1110; another ticket remains approved, so it does not prove a complete demo reset.
-
-**This update:** Documentation and evidence organization only. Application files were not changed.
-The images document visible changes in the supplied prototype; no local UI implementation or independent deployment check was performed.
-This repository holds documentation and evidence; the six-scenario prototype is developed and hosted separately.
-
-## 6. Remaining Post-Fix Verification
-
-- NS-1042: $100 recommendation, $110 requested/paid, working source citation and mandatory confirmation.
-- NS-1087: block the unresolved policy conflict; verified demo v2.1 clarification produces $0.
-- NS-1091: block missing payment; added verified demo record produces a coherent $75 revision.
-- NS-1110: block original $80, save $65 with a reason, and show the same Version 2 in review and confirmation.
-- Reject missing reasons, invalid amounts, stale-version approval and unconfirmed submission.
-- Verify double clicks, ticket switching/reset during an update and save failures cannot create false success.
-- Confirm original/revised values remain in history; test refresh persistence explicitly.
-- Exercise vague-request NS-1095, slow-analysis NS-1102, mobile layout and keyboard-only dialogs.
-- Use the supplied after-images as visual evidence; verify the deployed revision and record actual regression outcomes.
-
-These interaction checks remain pending. The four new captures document states, not a passed regression suite or a new human session.
-
-## 7. Structured Human Follow-Up
-
-Ask each founder to start a fresh session without being told the answer, then:
-
-1. Determine Alex's refundable amount and inspect its source.
-2. Resolve Jordan's policy uncertainty before deciding.
-3. Identify Taylor's missing record and recover with the verified demo evidence.
-4. Correct Jamie's amount and identify the current revision.
-5. Find the change history and explain whether any money moved.
-
-Record actual completion, assistance, errors and elapsed time; ask for confidence/ease ratings only
-after the task. Obtain permission for any recording. Target first useful understanding under 120 seconds,
-but do not report success without a measured session. Two participants provide qualitative learning.
-
-## 8. Evidence Access and Limits
-
-Open [all 16 screenshots][gallery], including the four after/reset captures. Direct references below open individual files.
-No new participant recording, measured task timing or independently verified deployment result was supplied.
-The public URL is supplied context; this update did not independently verify the current live deployment.
-
-The demonstrated records and decisions are fictional. External retrieval, real payments, production
-authorization, durable auditing and cross-user synchronization were not established.
-Use [05 — Metrics and Experiment](05_metrics_and_experiment.md) for a later controlled evaluation.
+The records are fictional; decisions and history are browser-local, with no real payments or production authorization.
+The history is not a secure or tamper-proof audit system [UT-09]. Direct-ticket refresh verification does not establish durable cross-user storage.
+This cleanup changes documentation only; it does not modify or redeploy the separate prototype.
+Use [05 — Metrics and Experiment](05_metrics_and_experiment.md) for a future controlled evaluation.
 
 [gallery]: assets/usability/evidence_index.md
 [UT-01]: assets/usability/01-first-recommendation.jpg
@@ -156,12 +127,10 @@ Use [05 — Metrics and Experiment](05_metrics_and_experiment.md) for a later co
 [UT-05]: assets/usability/05-payment-missing.jpg
 [UT-06]: assets/usability/06-payment-restored.jpg
 [UT-07]: assets/usability/07-calculation-mismatch.jpg
-[UT-08]: assets/usability/08-corrected-decision.jpg
 [UT-09]: assets/usability/09-audit-history-settled.jpg
 [UT-11]: assets/usability/11-requested-amount-after.jpg
 [UT-12]: assets/usability/12-approval-status-before.jpg
 [UT-13]: assets/usability/13-approval-status-after.jpg
 [UT-14]: assets/usability/14-update-state-before.jpg
 [UT-15]: assets/usability/15-update-state-after.jpg
-[UT-16]: assets/usability/16-correction-form.jpg
 [UT-17]: assets/usability/17-reset-retest.jpg

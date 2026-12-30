@@ -1,18 +1,18 @@
 # Research Evidence
 
 Sources for [01 - User Research](../../01_user_research.md). Participant IDs remain consistent across documents.
-Original screenshots, names, recording and survey exports are included at the applicant's request.
+Original founder screenshots and names remain public with participant consent confirmed by the applicant. Survey exports are retained unchanged.
 
 ## Interview Sources
 
 | ID | Participant | Evidence and Limits |
 | --- | --- | --- |
 | P01 | **Mahima Srivastava**, co-founder, **edhaaa.com** | Four original WhatsApp screenshots and nine exact interview answers |
-| P02 | **Tripti Agarwal**, **IIM Amritsar PlaceCom coordinator** | [Original call recording](interviews/p02_tripti_agarwal_iim_amritsar_placecom_interview.wav), about 10 minutes 7 seconds; twelve interviewer-confirmed paraphrases |
+| P02 | **Tripti Agarwal — IIM PlaceCom Coordinator** | [Twelve interviewer-confirmed answers](interviews/interview_notes.md#p02); original recording retained privately (about 10 minutes 7 seconds) |
 | P03 | **Kishan**, founder, **Kampus Companion** | Fifteen interviewer-confirmed paraphrases; no recording supplied |
 
 [All 36 answers](interviews/interview_notes.md) retain the supplied meanings. P02/P03 are not claimed as verbatim transcripts.
-The recording is the original supplied WAV, with no audio edits. Names and roles are provided by the researcher.
+Names and roles are provided by the researcher. The original recording is retained privately and can be provided upon request, subject to participant consent.
 
 ## Original WhatsApp Screenshots
 

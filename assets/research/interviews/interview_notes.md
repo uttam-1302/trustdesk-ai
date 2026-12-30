@@ -52,7 +52,9 @@ The participant did not identify a particular model or product in this answer.
 
 ## P02
 
-**Participant:** P02 - Tripti Agarwal, PlaceCom coordinator, IIM Amritsar
+**Participant:** P02 - Tripti Agarwal — IIM PlaceCom Coordinator
+
+The original recording is retained privately and can be provided upon request, subject to participant consent.
 
 **Q1. What are your major responsibilities as a PlaceCom coordinator?**
 
