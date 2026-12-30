@@ -4,7 +4,7 @@
 
 TrustDesk AI is a proposed AI assistant for customer support. This repository contains the assignment documents, evidence folders, and a minimal Vite starter for the prototype.
 
-**Status:** Project scaffold. Research, competitor testing, product decisions, usability testing, and experiment results are pending. Prompts and placeholders in the documents are not findings.
+**Status:** The user-research document contains three interview write-ups and their analysis. The PRD defines the proposed three-feature MVP, failure handling and four-week plan. Survey response analysis, competitor testing, usability testing and experiment results are pending. The included app remains a starter.
 
 ## Assignment Deliverables
 
