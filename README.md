@@ -48,7 +48,7 @@ TrustDesk AI combines AI-assisted recommendations, evidence verification, policy
 | [01 — User Research](01_user_research.md) | Three reported interviews, 19 survey entries, pain points and invalidated assumptions |
 | [02 — Competitive Teardown](02_competitive_teardown.md) | Two tasks across three tools; 17 genuine screenshots |
 | [03 — PRD and Strategy](03_prd_and_strategy.md) | Three features, four cuts, four-week sprint and failure matrix |
-| [04 — Usability and Iteration](04_usability_and_iteration.md) — optional stretch | Reported reviews and 12 screenshots; implementation/retests remain pending |
+| [04 — Usability and Iteration](04_usability_and_iteration.md) — optional stretch | Reported reviews and 16 screenshots, including before/after and reset evidence |
 | [05 — Metrics and Experiment](05_metrics_and_experiment.md) | Proposed metrics, Shadow → Assisted gate and staged rollout |
 
 Supporting evidence:
@@ -68,7 +68,7 @@ TrustDesk AI is a simulated prototype using fictional customer records and brows
 It does not execute actual financial transactions. Local history is not a secure or tamper-proof audit system.
 
 Research evidence includes named interview notes, original WhatsApp screenshots, the supplied interview recording and original survey exports.
-Usability fixes and post-fix verification remain pending. Proposed experiment thresholds are not measured results.
+Usability after-images document visible revisions; independent interaction and human retests remain pending. Proposed experiment thresholds are not measured results.
 
 ## Author
 
