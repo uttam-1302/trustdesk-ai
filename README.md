@@ -1,61 +1,76 @@
-# AntBox Product Intern Assignment
+# TrustDesk AI
 
-## Project: TrustDesk AI
+An evidence-first AI assistant for customer support refund decisions, built for the AntBox Product Intern assignment.
 
-TrustDesk AI is a proposed AI assistant for customer support. This repository contains the assignment documents, evidence folders, and a minimal Vite starter for the prototype.
+**Live Demo:** [Open TrustDesk AI](https://trustdeskdemo.netlify.app/)
 
-**Status:** The user-research document contains three interview write-ups and their analysis. The PRD defines the proposed three-feature MVP, failure handling and four-week plan. Survey response analysis, competitor testing, usability testing and experiment results are pending. The included app remains a starter.
+## Problem Statement
 
-## Assignment Deliverables
+AI-generated recommendations can be inaccurate, unsupported or based on outdated policies.
+Customer support teams need reliable recommendations without losing human control over critical decisions.
 
-- [01 — User Research](01_user_research.md)
+## Solution
+
+TrustDesk AI combines AI-assisted recommendations, evidence verification, policy validation and human approval into a transparent refund decision workflow.
+
+## Key Features
+
+- Evidence-backed AI recommendations
+- Clickable policy citations
+- Conflicting policy detection
+- Missing information identification
+- Refund calculation validation
+- Human-in-the-loop approval
+- AI recommendation correction
+- Transparent decision history
+
+## How It Works
+
+1. Select a customer support ticket.
+2. Review the AI-generated recommendation.
+3. Inspect the supporting evidence and policy.
+4. Resolve conflicts or missing information.
+5. Approve or correct the recommendation.
+6. Review the decision history.
+
+## Demo Scenarios
+
+| Scenario | Expected Outcome |
+| --- | --- |
+| Standard refund | Evidence-backed recommendation |
+| Conflicting policies | Approval blocked until resolved |
+| Missing information | Request verified evidence |
+| Incorrect AI calculation | Human correction required |
+| Decision tracking | Reviewable audit history |
+
+## Product Documentation
+
+- [01 — User Research and Survey Findings](01_user_research.md)
 - [02 — Competitive Teardown](02_competitive_teardown.md)
-- [03 — PRD and Strategy](03_prd_and_strategy.md)
-- [04 — Usability and Iteration (optional; pending)](04_usability_and_iteration.md)
-- [05 — Metrics and Experiment](05_metrics_and_experiment.md)
+- [03 — Product Requirements and Strategy](03_prd_and_strategy.md)
+- [04 — Usability Evaluation and Iteration](04_usability_and_iteration.md)
+- [05 — Metrics and Experiment Design](05_metrics_and_experiment.md)
 
-## Live Prototype
+Supporting evidence:
 
-Pending deployment. Replace this line with `[Open Live Demo](YOUR_NETLIFY_URL)` after deployment.
+- [Interview Evidence](assets/research/evidence_index.md) and [Full Interview Notes](assets/research/interviews/interview_notes.md)
+- [Survey Results and Original Export](assets/research/survey/survey_analysis.md) — 19 response entries
+- [Competitive Screenshots](assets/competitive/evidence_index.md)
+- [Usability Screenshots](assets/usability/evidence_index.md)
+- [Evidence Manifest](assets/evidence_manifest.csv) — original filenames and checksums
 
-The included app is a starter screen; the product workflow still needs to be designed and implemented.
+## Prototype Limitations
 
-## Run Locally
+TrustDesk AI is a simulated prototype using fictional customer records and browser-local decision history.
+It does not execute actual financial transactions. Local history is not a secure or tamper-proof audit system.
 
-Requires Node.js 22.12+ (Node.js 20.19+ also supported) and npm.
+This checkout contains the assignment documentation and a Vite/TypeScript starter; the deployed prototype's source has not been added here.
+Usability fixes and post-fix verification remain pending in the iteration report.
 
-```bash
-npm install
-npm run dev
-```
+## Author
 
-```bash
-npm run build
-npm run preview
-```
+**Buxi Uttam Sinha**
 
-Netlify configuration is included: build command `npm run build`, publish directory `dist`.
+B.Tech, Computer Science and Engineering — KIIT
 
-## Evidence
-
-- `assets/competitive/chatgpt/` — genuine ChatGPT test screenshots
-- `assets/competitive/claude/` — genuine Claude test screenshots
-- `assets/research/` — consented, anonymized research evidence
-- `assets/usability/` — consented, anonymized usability evidence
-
-Record dates, model/version labels, prompts, and actual outputs alongside screenshots. Remove personal information before committing evidence to a public repository. Do not commit API keys or confidential support tickets.
-
-## Publish to GitHub
-
-Create an empty public repository, then replace the placeholder URL before running:
-
-```bash
-git init
-git add .
-git commit -m "Initial AntBox assignment"
-git branch -M main
-git remote add origin YOUR_GITHUB_REPOSITORY_URL
-git push -u origin main
-```
-
-If Git is already initialized, skip `git init`. If `origin` already exists, inspect it with `git remote -v` before changing it.
+**Assignment:** AntBox Product Intern

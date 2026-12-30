@@ -1,386 +1,242 @@
 # 01 — User Research
 
-## TrustDesk AI: Understanding Trust in Everyday AI-Assisted Work
+**Project:** TrustDesk AI | **Researcher:** Buxi Uttam Sinha | **Updated:** 31 December 2026
 
-**Researcher:** Buxi Uttam Sinha
+**Evidence:** Three interviews, four founder screenshots, one call recording and **19 survey responses**.
+Survey proof and complete question-level results are available in the [survey analysis][survey].
 
-**Document updated:** 30 December 2026
+## 1. Main Finding
 
-**Scope:** Three interviews covering e-commerce, placement coordination, and student-platform operations. Interview findings and product implications are documented below. Survey response analysis will be added when the response data is available.
+Participants want help with repetitive work while retaining control over consequential decisions.
+They identify specific checks—records, policy, eligibility and payment details—before acting.
+The opportunity is to reduce preparation and verification effort within a reviewable workflow.
+The interviews do not establish time savings or demand for a fully autonomous assistant.
 
-## 1. Research Objective
+**Product direction:** Begin with a support lead reviewing a refund recommendation, its evidence,
+and the final approval. Test whether this makes the complete checked task easier.
 
-Understand where repetitive operational work creates demand for AI assistance, why people still check AI-generated information, and which decisions they are willing to delegate.
+## 2. Participants and Method
 
-The study focused on five questions:
+Semi-structured interviews covered responsibilities, repeated tasks, AI use, verification and approval.
+Participants came from different operational roles; they are not three dedicated support team leads.
+The survey export covers 19 response entries collected on 30 December 2026; recruitment is not documented.
 
-1. Which recurring tasks create the most operational effort?
-2. How are AI tools currently used, and where do they fall short?
-3. What information do people check before acting on an AI recommendation?
-4. Which tasks can be automated, and which require human approval?
-5. What would make an AI assistant useful enough to keep using?
-
-The purpose was to inform TrustDesk AI's workflow and trust controls, rather than assume that faster text generation alone solves the user's problem.
-
-## 2. Method and Evidence
-
-### Research approach
-
-Three semi-structured interviews explored responsibilities, repeated tasks, AI usage, verification practices, and decision-making boundaries. The researcher also distributed a Google Forms survey and reports collecting more than 20 responses. Survey results are not included in the findings below because the response data has not yet been supplied.
-
-| Participant | Operational context | Method | Evidence used in this document |
+| ID | Participant / Context | Method | Evidence |
 | --- | --- | --- | --- |
-| P01 | E-commerce founder | WhatsApp interview | Four conversation screenshots; participant answers transcribed below |
-| P02 | Placement committee coordinator | Phone interview | Interviewer-confirmed approximate answers; a call recording was also supplied |
-| P03 | Student-platform founder | Phone interview | Interviewer-confirmed approximate answers covering operations reportedly involving 10,000+ students |
+| P01 | Mahima Srivastava — co-founder, edhaaa.com; products, orders and customer communication | WhatsApp | [Four screenshots][research-index] |
+| P02 | Tripti Agarwal; IIM Amritsar PlaceCom coordinator | Phone | [Recording][P02-audio] and [confirmed notes][P02-notes] |
+| P03 | Kishan — founder, kampuscompanion.com; operations reportedly involving 10,000+ students | Phone | [Confirmed notes][P03-notes]; no recording supplied |
 
-Participant IDs and role descriptions are used throughout this document to limit identifying details. Individual names, business names, institutional affiliations, and profile photographs are omitted from the public write-up.
+### Evidence quality
 
-### How to read the answers
+- P01 quotations below preserve screenshot wording; spacing is normalized.
+- P02/P03 summaries are interviewer-confirmed paraphrases of the actual conversations.
+- The recording was supplied, but no independent transcript or timestamp alignment was completed.
+- Interview dates are not established; original screenshot filenames indicate capture dates.
+- The platform's 10,000+ reach is reported context, not the number of research participants.
+- Participant names and roles are supplied by the researcher; survey entries are not matched to interviewees.
 
-- **P01:** Answers in quotation marks are transcribed from the supplied WhatsApp screenshots. Original wording is retained, with spacing normalized.
-- **P02 and P03:** Answers are paraphrases checked by the interviewer against the actual interviews. The researcher explicitly confirmed that all supplied answers reflect those conversations, with approximate wording. They are not presented as verbatim quotations or independently transcribed audio.
-- **Analysis:** Themes, priorities, and proposed features are the researcher's interpretation of the interview evidence. They are distinguished from participant answers.
-- **Quantities:** The platform's 10,000+ student reach and the survey's 20+ responses are researcher-reported context, not independently audited counts.
+All **36 answers** remain available in the [interview notes][all-notes].
+Use the [evidence index][research-index] to inspect sources and provenance.
 
-The P02 recording is approximately 10 minutes 7 seconds long. It is retained as a private source; no audio timestamps or direct audio quotations are claimed here. Exact interview dates were not recorded in the supplied notes; screenshot filenames identify capture dates rather than establishing when the interviews took place.
+## 3. Interview Findings
 
-### Consent and evidence handling
+### P01 — Mahima Srivastava, Edhaaa co-founder
 
-P01 explicitly agreed in the WhatsApp conversation to notes being taken and responses being used anonymously for the assignment. That agreement does not establish permission to publish identifying screenshots. Public-sharing consent for the P02 recording and for identifying P02/P03 details was not documented in the supplied material.
-
-Raw screenshots and audio remain outside the public project files. This document preserves the participant answers as text and uses role-based IDs. The [evidence index](assets/research/evidence_index.md) records which supplied source supports each interview.
-
-## 3. P01 — E-commerce Founder
-
-**Context:** A founder handling product operations, customer communication, marketing, and vendor coordination.
-
-**Evidence:** Four WhatsApp screenshots. The exchange includes consent, operational questions, AI usage, and a refund decision scenario.
-
-### Interview answers
-
-**Q1. What are the major responsibilities you handle daily?**
-
-> I mainly handle products, customer communication, orders, marketing and coordination with vendors.
-
-**Q2. Which responsibilities are most repetitive or time-consuming?**
+**Workflow:** Product management, customer communication, orders, marketing and vendor coordination.
+**Sources:** [Responsibilities][P01-01], [queries and AI use][P01-02], [review and refunds][P01-03].
 
 > Responding to customer queries and managing product information is repetitive
 
-**Q3. What kinds of questions do customers usually ask?**
-
-> Mostly about product availability, prices, delivery timelines and customization options.
-
-**Q4. Approximately how much time do these repetitive tasks take each day?**
-
-> It varies depending on the number of orders and inquiries
-
-No numeric time estimate was provided. A daily time-saving estimate cannot be calculated from this answer.
-
-**Q5. Do you currently use AI tools for your business?**
-
-> I sometimes use AI for content creation, marketing ideas and product descriptions
-
-The participant did not identify a particular model or product in this answer.
-
-**Q6. What was the last business-related task you used AI for?**
-
-> I used it to help prepare product descriptions and promotional content
-
-**Q7. Have AI-generated responses been incorrect or unsuitable for your business?**
-
-> Sometimes the generated information is too generic or includes details that aren't relevant to the product
-
-**Q8. Would you allow an AI assistant to respond directly to customers?**
+Customers repeatedly ask about availability, prices, delivery and customization.
+AI is sometimes used for descriptions and promotional content, but output can be generic or irrelevant.
 
 > For basic questions probably I would allow but for complicated ones I would prefer to review the response
 
-**Q9. If AI recommended approving a refund, what would you check first?**
+For a proposed refund, the founder would check order details, the reason and company policy.
+The answer describes a hypothetical approval boundary, not a documented AI refund incident.
 
-> I would check the order details, reason for refund and applicable company policy post that only I would refund but won't rely or approve such amount on AI basis
+**Analysis:** Automation comfort depends on consequence and complexity.
+Routine drafting is a reasonable starting point; refund decisions need visible checks and approval.
+Variable workload was reported without a numeric daily time estimate.
 
-### Analysis
+**Design implication:** Supply business context, distinguish simple queries from exceptions,
+and present the evidence required for a refund beside the recommendation.
 
-The founder describes two separate needs: reducing repeated communication and retaining control over decisions with financial consequences. Common questions about availability, prices, delivery, and customization identify a concrete starting workflow for assistance.
+### P02 — Tripti Agarwal, IIM Amritsar PlaceCom coordinator
 
-Current AI use is concentrated in content preparation. The participant reports generic or irrelevant output, which suggests that business context matters to usefulness. This does not establish that a particular AI product failed or that a customer was harmed.
+**Workflow:** Recruiter coordination, student records, eligibility, scheduling and communication.
+**Sources:** [Approximately 10-minute recording][P02-audio] and [12 confirmed answers][P02-notes].
 
-The participant's willingness to automate is conditional. Basic questions could be delegated, while complex responses need review. In the hypothetical refund scenario, the founder names three checks: order details, refund reason, and company policy. The evidence supports presenting those checks alongside a recommendation and retaining an explicit approval step. It does not establish that the participant has experienced an actual AI-related refund error.
+| Reported Need | Interpretation |
+| --- | --- |
+| Repeated spreadsheet updates, reminders and student questions | Preparation and communication are useful assistance opportunities |
+| Information spread across Sheets, Forms, email and WhatsApp | Faster drafting alone does not solve source-finding effort |
+| Important details checked against recruiter emails, job descriptions and guidelines | Users need the authoritative source, not only a fluent summary |
+| Final eligibility and official decisions require human approval | Preliminary filtering must remain distinct from final exclusion |
 
-## 4. P02 — Placement Committee Coordinator
+The notes describe the risk of omitting an eligibility condition, but identify no dated incident.
+Verification effort varies with complexity; no numeric estimate was supplied.
+The retention answer describes reasons a tool could become unhelpful, not a named abandonment event.
 
-**Context:** A coordinator working between students, recruiters, and a placement committee.
+**Analysis:** A small communication error can affect a student's opportunity.
+The useful boundary is between preparing information and deciding an official outcome.
+This is adjacent-domain evidence for source checking and accountability, not validation of a placement MVP.
 
-**Evidence:** Interviewer-confirmed paraphrases of the phone interview. A recording was supplied as supporting private material; the wording below is not a verbatim audio transcript.
+**Design implication:** Expose the original requirement, flag conflicts and retain an accountable reviewer.
 
-### Interview answers
+### P03 — Kishan, Kampus Companion founder
 
-**Q1. What are your major responsibilities as a PlaceCom coordinator?**
+**Workflow:** Registrations, repeated student queries, payments and operational exceptions.
+**Source:** [15 interviewer-confirmed answers][P03-notes].
 
-*Paraphrased answer:* Responsibilities include coordinating with recruiters, communicating placement opportunities to students, maintaining student databases, scheduling interviews, managing eligibility criteria, and keeping communication clear between students, recruiters, and the placement committee.
+| Reported Need | Interpretation |
+| --- | --- |
+| Repeated confirmation, payment, eligibility and certificate queries | A focused recurring-query workflow may reduce preparation work |
+| Deducted payment without confirmed registration | Resolution needs comparison of records, not just a polished response |
+| Refunds require transaction, status and policy checks | Recommendations should expose those checks before approval |
+| Conflicting sources should be highlighted | Unresolved authority needs a visible pending state |
+| Later complaints require a decision history | Preserve recommendations, changes and approver information |
 
-**Q2. Which tasks are repetitive or time-consuming?**
+The founder favors recommendations with evidence while keeping financial approval with an authorized person.
+Setup, correction and verification can offset the benefit of AI.
+No P03 recording, production tool-usage frequency or measured error rate was provided.
 
-*Paraphrased answer:* Updating spreadsheets, filtering eligible students, sending reminders, collecting student information, and answering recurring questions take considerable effort. During placement season, several recruitment processes may need coordination at the same time.
+**Analysis:** Exception handling and traceability are stronger opportunities than generic content generation.
+Decision history is directly supported by this participant and still needs wider validation.
 
-**Q3. How do you manage student queries and recruiter communication?**
+**Design implication:** Connect evidence, exception handling and approval in one case workflow.
 
-*Paraphrased answer:* Student communication is generally handled through WhatsApp groups and email. Recruiter communication is more formal and usually happens through email and phone calls. Common student questions concern eligibility, deadlines, interview schedules, and selection processes.
+## 4. Findings Across the Interviews
 
-**Q4. What tools do you currently use to manage placement operations?**
+These are patterns within three interviews, not estimates of market prevalence.
+Question references resolve to the retained [interview notes][all-notes].
 
-*Paraphrased answer:* Microsoft Excel, Google Sheets, Google Forms, email, and WhatsApp support the workflow. Information can become scattered across these tools, requiring cross-checking between sources.
-
-**Q5. Have you used AI for placement-related tasks?**
-
-*Paraphrased answer:* Tools such as ChatGPT can help draft professional emails, improve communication, summarize job descriptions, and organize information. They can reduce effort in documentation and routine communication.
-
-**Q6. Can you describe a specific instance when an AI response was incorrect or unreliable?**
-
-*Paraphrased answer:* An AI-generated job-description summary can leave out an important eligibility condition or misinterpret a recruiter requirement. Sharing it without verification could confuse students.
-
-The supplied answer describes a failure mode but does not identify a dated incident, employer, or affected student. It is therefore not counted as a documented operational incident.
-
-**Q7. How do you verify AI-generated information before sharing it?**
-
-*Paraphrased answer:* Compare generated information with the original recruiter email, job description, or official placement guidelines. Eligibility, deadlines, compensation, and interview schedules must be checked before important announcements are circulated.
-
-**Q8. How much time does manual verification take?**
-
-*Paraphrased answer:* The effort depends on task complexity. A straightforward email takes relatively little time to check, while eligibility criteria, student records, or several recruiter requirements take longer. Verification can reduce the overall benefit of using AI.
-
-No numeric verification-time estimate was supplied.
-
-**Q9. Which tasks would you be comfortable automating?**
-
-*Paraphrased answer:* Routine reminders, frequently asked questions, email drafts, document summaries, spreadsheet organization, and preliminary eligibility filtering are suitable areas for assistance.
-
-**Q10. Which decisions should require human approval?**
-
-*Paraphrased answer:* Final eligibility decisions, official recruiter communication, placement-policy changes, candidate shortlisting, and decisions affecting students' placement opportunities should require human approval. AI can assist, while accountability remains with the placement team.
-
-**Q11. Have you stopped using any AI or software tool? If yes, why?**
-
-*Paraphrased answer:* Too much manual input, inconsistent results, or poor fit with the existing workflow reduces a tool's usefulness. A tool that adds work provides little reason to continue using it.
-
-No specific discontinued tool or confirmed abandonment event was identified in the supplied answer.
-
-**Q12. What would make an AI assistant more useful and trustworthy?**
-
-*Paraphrased answer:* It should understand placement policies, recruiter requirements, and student information; provide accurate recommendations with supporting sources; identify conflicting information; allow review of important decisions; and be usable without extensive setup.
-
-### Analysis
-
-The coordinator's work involves repeated communication as well as checks that can affect a student's opportunity. These should be treated differently: drafting a reminder has a different consequence from deciding final eligibility.
-
-The participant's verification method is specific: return to the recruiter email, job description, and official guidelines. An assistant should therefore make the relevant source easy to inspect, especially for eligibility conditions, dates, compensation, and schedules.
-
-Scattered information is an additional workflow problem. Faster drafting may offer limited value if the coordinator must still locate and compare several sources. Preliminary filtering can assist the coordinator, but the participant's answer does not justify automatically excluding students or sending official decisions.
-
-## 5. P03 — Student-Platform Founder
-
-**Context:** A founder discussing student-platform operations reportedly involving more than 10,000 students. This is organizational context, not the number of research participants or a measured daily support volume.
-
-**Evidence:** Interviewer-confirmed approximate answers from the phone conversation. No recording or independently verified transaction records were supplied for this interview.
-
-### Interview answers
-
-**Q1. How do you manage operations involving more than 10,000 students?**
-
-*Paraphrased answer:* Registrations and student information are centralized through the platform, but communication and exception handling still need manual involvement. Managing individual problems during registrations at scale is more difficult than collecting the data itself.
-
-**Q2. What are the most common student queries?**
-
-*Paraphrased answer:* Registration confirmation, payment status, eligibility, incorrect personal details, certificates, and event information. Repeated questions create additional workload.
-
-**Q3. How do you handle refund requests?**
-
-*Paraphrased answer:* Check the transaction ID, registration status, payment records, and applicable refund conditions before processing a refund. A student's message alone is insufficient for a financial decision.
-
-**Q4. What is the biggest challenge in handling payments?**
-
-*Paraphrased answer:* A student may report that money was deducted without their registration being confirmed. The team needs to compare records before deciding whether to confirm the registration or initiate a refund.
-
-**Q5. Do you currently use AI tools?**
-
-*Paraphrased answer:* AI can support communication drafts, summaries, content generation, feedback analysis, and technical development. Operational decisions are a different use case from content generation.
-
-The supplied answer does not establish which tools are routinely used, how often they are used, or which listed uses have been adopted in production.
-
-**Q6. What concerns do you have about AI-generated responses?**
-
-*Paraphrased answer:* AI can give an incorrect answer confidently. If the team distributes that answer to many students without checking it, a small error can create a larger operational problem.
-
-**Q7. Do you manually verify AI-generated information?**
-
-*Paraphrased answer:* Minor corrections to general content are manageable. Information involving payments, deadlines, eligibility, or official announcements should be checked against the original source.
-
-**Q8. Does AI always save time?**
-
-*Paraphrased answer:* No. Explaining context, correcting responses, and verifying information can take enough effort that completing a task manually becomes easier.
-
-**Q9. Would you allow AI to approve refunds automatically?**
-
-*Paraphrased answer:* AI could prepare a recommendation after checking relevant records, but final approval should remain with an authorized team member because the decision carries financial responsibility.
-
-**Q10. What would make you trust an AI recommendation?**
-
-*Paraphrased answer:* Seeing where the information came from. A refund recommendation should show the payment record, relevant refund policy, and the basis for the recommendation.
-
-**Q11. What should AI do when sources conflict?**
-
-*Paraphrased answer:* Highlight the conflict instead of choosing a source without informing the user. A fast but incorrect decision is worse than a slightly delayed, accurate one.
-
-**Q12. Would an audit history be useful?**
-
-*Paraphrased answer:* Yes. If a student later raises a complaint, the team should be able to see the recommendation, who approved it, and what corrections were made.
-
-**Q13. Why might you stop using an AI tool?**
-
-*Paraphrased answer:* Excessive setup, repeated inaccuracies, and another layer of manual verification reduce usefulness. The tool should reduce operational complexity.
-
-This describes adoption and retention concerns; no named tool or measured discontinuation rate was supplied.
-
-**Q14. How quickly should a new AI tool deliver value?**
-
-*Paraphrased answer:* The team should be able to try it on a real operational problem soon after signing up. A lengthy configuration process makes adoption difficult for a small startup team.
-
-**Q15. What would your ideal AI operational assistant look like?**
-
-*Paraphrased answer:* It should work with existing data and policies, handle repeated student queries, identify exceptional cases, recommend actions, escalate sensitive decisions to the right team member, and explain its recommendations.
-
-### Analysis
-
-This interview highlights the gap between answering a question and resolving an operational exception. A payment-deducted-but-registration-unconfirmed case requires comparing records; a polished response alone does not resolve it.
-
-The founder asks for traceability at two levels: evidence supporting the current recommendation and a history of who approved or changed it. Conflict visibility and approval history are therefore useful product directions, although this interview does not establish how common those needs are across the wider market.
-
-The participant also identifies a practical adoption test: whether the tool reduces total work after context-setting, correction, and verification are included. This argues for measuring the complete task rather than only the time to generate a draft.
-
-## 6. Findings Across the Interviews
-
-The findings below describe these three interviews only. They are not survey statistics or estimates of market prevalence.
-
-| Finding | Evidence | Interpretation for TrustDesk AI |
+| Finding | Supporting Answers | Product Meaning |
 | --- | --- | --- |
-| Repeated questions create operational work | P01 Q2–Q3; P02 Q2–Q3; P03 Q2 | Start with a clearly defined recurring-query workflow rather than a general assistant |
-| Sensitive decisions need human accountability | P01 Q8–Q9; P02 Q10; P03 Q9 | Separate drafting and recommendations from permission to take action |
-| Recommendations need business-specific evidence | P01 Q9; P02 Q7; P03 Q3 and Q10 | Show case records and the applicable policy alongside the proposed next action |
-| Verification can reduce AI's time advantage | P02 Q8; P03 Q8 | Evaluate completion time including checking and correction |
-| Conflicting information should be visible | P02 Q12; P03 Q11 | Surface disagreements for review rather than silently resolving them |
-| Setup and extra manual work can deter adoption | P02 Q11–Q12; P03 Q13–Q14 | Test a short path from providing context to reviewing a useful recommendation |
-| A review history can support accountability | P03 Q12 | Consider a decision log; validate demand beyond this participant |
+| Repeated communication creates work | P01 Q2–Q3; P02 Q2–Q3; P03 Q2 | Start with a narrow recurring workflow |
+| Consequential decisions need accountability | P01 Q8–Q9; P02 Q10; P03 Q9 | Separate recommendation from authorized action |
+| Important claims need inspectable sources | P01 Q9; P02 Q7; P03 Q3/Q10 | Show records and policy beside the output |
+| Checking can reduce AI's time advantage | P02 Q8; P03 Q8 | Measure complete checked-task time |
+| Conflicts and setup affect usefulness | P02 Q11–Q12; P03 Q11/Q13–Q14 | Make missing authority explicit and onboarding short |
+| History helps explain past decisions | P03 Q12 | Validate a revision and approval log |
 
-### Finding 1 — Users want help with repetition, with boundaries around consequential actions
+## 5. Prioritized Problems
 
-All three interviewees describe recurring communication or administrative work. All three also express a boundary around sensitive decisions: refunds for P01/P03 and placement decisions for P02.
+Priority reflects potential consequence and relevance to a first refund workflow, not a revenue score.
 
-The product opportunity is to reduce preparation and checking effort while keeping an authorized person in control of the final action. This does not mean every reply must receive the same review treatment. P01 explicitly distinguishes basic questions from complicated ones.
+| Priority | Problem | First Product Response |
+| --- | --- | --- |
+| P0 | Unsupported financial or eligibility decision | Require evidence checks and explicit review |
+| P0 | Recommendation cannot be checked against the applicable source | Show the governing passage and case facts |
+| P1 | Repeated preparation and scattered information | Group context and generate a reviewable draft |
+| P1 | Missing or conflicting information | Keep approval blocked until critical issues are resolved |
+| P1 | Setup and correction outweigh saved effort | Test onboarding and total task effort |
+| P2 | Past decision is difficult to reconstruct | Validate revision history with additional operators |
 
-### Finding 2 — Trust depends on information users can inspect
+P0 safeguards should remain in scope even if delivery time requires cutting visual polish.
 
-Participants identify concrete evidence they would check: order details, payment records, refund conditions, recruiter emails, job descriptions, and official guidelines. A generic assurance of accuracy would not perform those checks for them.
+## 6. Assumptions Challenged
 
-TrustDesk AI should connect each recommendation to the relevant source and identify missing information. Source visibility can help review, but a citation alone does not establish that a recommendation is correct; the source must actually support it.
+These are product assumptions evaluated against the interviews, not a dated pre-study belief log.
 
-### Finding 3 — The useful unit of speed is a completed, checked task
+| Assumption | Contrary Evidence | Product Change |
+| --- | --- | --- |
+| People seeking less repetitive work also want autonomous consequential decisions | P01/P02/P03 retain consequential approval; survey: 12/19 prefer review of every action or exceptions, 5/19 prefer manual work, 1/19 automatic execution | Separate drafting from execution; validate review-led assistance |
+| Faster generation alone makes AI useful | P01 reports irrelevant content; P02/P03 describe checking effort; among survey AI users, four select inaccurate answers and two each select checking/setup as their biggest reduction concern | Measure the complete checked task and bring supporting evidence into review |
 
-P02 and P03 describe verification effort that can reduce AI's benefit. P01 reports irrelevant or generic content that may need revision. The research therefore supports measuring time through final review, rather than treating fast generation as proof of time saved.
+The evidence challenges these assumptions in the interviewed contexts.
+It does not show that every user rejects automation or that citations alone solve trust.
 
-No participant supplied a numeric baseline that supports a claim such as a particular number of hours saved per day.
+## 7. Product Decisions Informed by Research
 
-### Finding 4 — Exception handling needs different support from routine drafting
+**Working problem:** Operators need help reaching a correct, explainable decision without repeatedly
+searching records, correcting generic output or surrendering responsibility for the outcome.
 
-Refunds, payment mismatches, and final eligibility decisions require more context and accountability than a reminder or a product description. The assistant should recognize when facts are missing or sources conflict and provide a clear review or escalation path.
+| Decision | Evidence | Validation Needed |
+| --- | --- | --- |
+| Start with refund review for a support lead | P01 refund checks; P03 payment/refund verification | Recruit dedicated support leads and observe real workflow needs |
+| Show policy and case evidence with each recommendation | P01 Q9; P02 Q7; P03 Q10 | Can users detect errors accurately with less effort? |
+| Separate supported, review-needed and blocked cases | P02 Q12; P03 Q11 | Do users understand unresolved authority and act appropriately? |
+| Require approval of the current recommendation revision | P01 Q8–Q9; P02 Q10; P03 Q9 | Does the control prevent unsupported decisions? |
+| Explore a decision history | P03 Q12 | What history do additional operators actually need? |
 
-The exact rules for classifying these cases still need to be defined with the relevant policy owner. The interviews establish the need for a boundary, not a validated automatic risk classifier.
+The [PRD](03_prd_and_strategy.md) translates these decisions into three features.
+The [competitive teardown](02_competitive_teardown.md) tests how existing tools handle similar cases.
 
-## 7. Pain-Point Prioritization
+## 8. Survey Findings — 19 Exported Responses
 
-Priorities below are product judgments based on relevance to a first customer-support workflow and the potential consequence of an error. They are not calculated frequency or revenue scores.
+**Questionnaire:** [AI Workflow Trust — User Research](https://forms.gle/FidnrwDDAYg7jGKU9).
+**Collection:** 30 December 2026, 15:51–21:28 IST. This supplied export has **19 entries**, replacing
+the earlier 20+ estimate for this analysis. No additional responses are assumed.
 
-P0 identifies essential decision safeguards, P1 identifies core workflow improvements, and P2 identifies an additional capability to validate.
-
-| Priority | Pain point | Evidence | Product response |
+| Finding | Count / Denominator | Share | Interpretation |
 | --- | --- | --- | --- |
-| P0 | Acting on an unsupported financial or eligibility recommendation | P01 Q9; P02 Q10; P03 Q3 and Q9 | Keep consequential actions behind authorized review; display missing checks |
-| P0 | Difficulty checking whether a recommendation follows the right source | P01 Q9; P02 Q7; P03 Q10 | Show the relevant policy passage and case facts beside the recommendation |
-| P1 | Repeated queries and manual preparation | P01 Q2–Q3; P02 Q2–Q3; P03 Q2 | Draft answers for recurring questions using supplied business context |
-| P1 | Conflicting or scattered information | P02 Q4 and Q12; P03 Q4 and Q11 | Group relevant evidence and flag disagreements |
-| P1 | Setup, correction, and verification offset time saved | P02 Q8 and Q11–Q12; P03 Q8 and Q13–Q14 | Test onboarding and measure total task completion effort |
-| P2 | Difficulty reconstructing a past decision | P03 Q12 | Explore a record of recommendations, edits, and approvals |
+| Repetitive tasks daily or several times weekly | 10/19 | 52.6% | Frequent operational work is present, but roles vary |
+| Human approval for every action or exceptions | 12/19 | 63.2% | Supports testing a review-led workflow |
+| Prefers manual high-stakes work | 5/19 | 26.3% | AI adoption cannot be assumed |
+| Prefers automatic execution within limits | 1/19 | 5.3% | Full execution is a minority preference here |
+| Original-source link as most helpful action aid | 6/19 | 31.6% | Largest single choice, not a majority |
+| Verifies every/most times among work-AI users | 9/18 | 50.0% | Source checking remains important |
+| First useful result under two minutes among work-AI users | 8/18 | 44.4% | Test onboarding speed; this is not TrustDesk activation |
+| Inaccurate answers as biggest reduction concern among work-AI users | 4/18 | 22.2% | Reliability is one friction, alongside setup, checking and privacy |
+| More than three weeks and still using, among work-AI users | 13/18 | 72.2% | Continued use is common; this is not measured cohort retention |
 
-## 8. Two Product Assumptions Challenged
+**Denominators:** All 19 entries inform role/preference questions. S10 reports never using AI for work
+but also answers AI-use questions; retain it in raw proof and exclude it from applicable AI-use metrics (n=18).
+No structured response cells are empty. Percentages are rounded; interviewees are not added to the total.
 
-These are product assumptions evaluated against the supplied interviews. They are not presented as a dated record of beliefs documented before the study.
+**Role limitation:** Only 1/19 selects customer support, and that entry is S10. The survey does not
+validate adoption among experienced support leads. Six select student coordination, six None of these,
+four Other repetitive work, and one each finance/operations and administration.
 
-| Assumption | Interview evidence that challenges it | Resulting product decision |
-| --- | --- | --- |
-| Users who want to reduce repetitive work will also want AI to make consequential decisions automatically | P01 permits basic replies but wants to review complex responses and check refunds; P02 retains approval for final eligibility and official decisions; P03 retains authorized refund approval | Separate assistance from execution. Begin with reviewable recommendations and explicit approval for consequential actions |
-| Generating an answer quickly is sufficient to make an AI workflow useful | P01 describes generic or irrelevant content; P02 and P03 describe checking and correction effort; P03 also identifies setup effort | Measure the complete checked task. Bring supporting evidence into the review workflow and test whether setup plus verification still yields a net benefit |
+**Analysis:** Human control and source inspection support the interview direction, but preferences differ.
+Editing/approval and uncertainty indicators each receive 4/19 selections; source links alone will not satisfy everyone.
+Free-text S07 describes textbook checking and rewriting; S19 reports repeated review and tracing difficulties;
+S18 reports no complaints. These are respondent accounts, not independently verified product incidents.
 
-The evidence challenges these assumptions in the interviewed contexts. It does not establish that all users reject automation or that source visibility alone will resolve their concerns.
+Proof: [original ZIP][survey-zip] · [original CSV][survey-raw] · [timestamp-free responses][survey-responses]
+· [all question frequencies][survey-frequencies] · [full analysis and limitations][survey].
 
-## 9. Product Direction for TrustDesk AI
+## 9. Limits and Next Validation
 
-### Working problem statement
+- Three different operational roles provide depth but do not establish a validated customer segment.
+- Accounts are self-reported; no live operational tasks or support records were audited.
+- Hypothetical and leading questions may affect expressed automation preferences.
+- No measured workload, error frequency, financial impact or time-saving baseline is available.
+- Survey entries are heterogeneous and self-reported; the export does not establish unique individuals or cohort retention.
+- P02/P03 wording is approximate; concerns are not counted as verified incident rates.
+- Source assets identify participants. Visible P01 consent covers anonymous responses, not identified publication;
+  permission to publish identified screenshots/audio is not established by the supplied material.
 
-People handling repetitive support and coordination tasks need help producing accurate, context-specific responses. Before acting on a consequential recommendation, they must still check records, policies, and exceptions. AI assistance creates value only if it reduces that overall effort while preserving accountability.
+Next, test the review flow with representative support operators and strengthen role-specific recruitment.
+Measure correctness, checking/correction time and whether users notice missing facts or conflicts.
+Use comparable cases and the existing workflow as a baseline; set experiment rules in
+[05 — Metrics and Experiment](05_metrics_and_experiment.md) before collecting outcomes.
 
-### Recommended first workflow
+## 10. Evidence Quick Access
 
-**An operator reviewing a customer-support or refund recommendation against supplied policy and case details.**
+| Reference | Open |
+| --- | --- |
+| P01-01 / P01-02 | [Consent and responsibilities][P01-01] — [Queries and AI use][P01-02] |
+| P01-03 / P01-04 | [AI limits and refund checks][P01-03] — [Closing and survey][P01-04] |
+| P02 | [Tripti Agarwal interview recording][P02-audio] — [Confirmed answers][P02-notes] |
+| P03 | [Confirmed founder answers][P03-notes] |
+| Survey | [Original export][survey-zip] · [19 response entries][survey-responses] · [Complete analysis][survey] |
+| Source detail | [All 36 answers][all-notes] — [Evidence index][research-index] — [Original filenames and checksums][manifest] |
 
-This is a proposed focus supported most directly by P01's e-commerce workflow and P03's payment/refund checks. P02 contributes evidence about source verification and human approval in another domain. The placement interview does not establish placement operations as a customer-support market or validate a separate placement product.
-
-### Proposed review flow
-
-1. The operator provides the customer request, relevant case facts, and approved policy.
-2. The assistant identifies missing facts or conflicting evidence.
-3. It proposes a next action and a customer-facing draft with supporting source passages.
-4. The operator reviews, edits, approves, or escalates the recommendation.
-5. For consequential decisions, the product records the reviewed recommendation and the authorized decision.
-
-### Requirements to carry into the PRD
-
-| Proposed requirement | Research basis | What still needs validation |
-| --- | --- | --- |
-| Business-specific answers | P01 Q7; P02 Q12; P03 Q15 | Whether supplied context improves answer correctness and relevance |
-| Inspectable supporting sources | P01 Q9; P02 Q7; P03 Q10 | Whether users can verify recommendations accurately and with less effort |
-| Missing-information and conflict states | P02 Q12; P03 Q3–Q4 and Q11 | Whether users notice these states and take the appropriate next step |
-| Human approval for consequential actions | P01 Q8–Q9; P02 Q10; P03 Q9 | Whether the approval flow prevents unsupported commitments without unnecessary friction |
-| Short onboarding | P02 Q12; P03 Q13–Q14 | Time and assistance needed to reach a useful first reviewed recommendation |
-| Decision history | P03 Q12 | Whether additional users need it and what information should be retained |
-
-These recommendations inform [03 — PRD and Strategy](03_prd_and_strategy.md). Evaluation should track correctness, total handling time, correction effort, and unsupported commitments in [05 — Metrics and Experiment](05_metrics_and_experiment.md). The interviews do not establish numeric launch thresholds.
-
-## 10. Survey
-
-**Survey:** AI Workflow Trust — User Research
-
-**Questionnaire link:** [Open the Google Form](https://forms.gle/FidnrwDDAYg7jGKU9)
-
-The researcher reports collecting more than 20 responses and will provide the response data later. The form link identifies the questionnaire; it does not provide access to the underlying responses. No response-level data, exact total, question-level counts, percentages, or survey charts are included here.
-
-When the responses are added, this section should report the collection dates, recruitment method, exact response count, and the denominator for each question. Relevant areas to analyze, if covered by the actual questionnaire, include AI usage, errors, verification effort, automation comfort, adoption barriers, and requested trust features. Compare those results with the interview themes without treating the interviewees as additional survey respondents unless their participation is confirmed.
-
-The current product recommendations rely on the three interviews, not on unexamined survey responses.
-
-## 11. Research Limitations
-
-- **Three role-specific interviews:** These provide depth across different workflows, but cannot establish how common a problem is in the wider market.
-- **Self-reported behavior:** The study did not observe participants completing live operational tasks or audit their tools, support records, or platform activity.
-- **Different evidence formats:** P01 has screenshot-backed wording; P02/P03 use interviewer-confirmed paraphrases. Those paraphrases preserve the reported meaning but cannot support claims about exact language or tone.
-- **Hypothetical and leading questions:** Questions proposing AI automation, refund approval, and trust features may encourage agreement. Stated willingness to use a feature is not proof of actual adoption.
-- **No measured time baseline:** Daily workload, verification time, error frequency, and financial impact were not quantified in the supplied answers.
-- **Limited incident detail:** Concerns about omitted eligibility rules or confident errors do not establish a documented incident count or measured failure rate.
-- **Different domains:** Shared themes suggest useful design principles, but do not show that one workflow or integration will suit every participant.
-- **Survey analysis deferred:** Quantitative corroboration will be added when the response data is provided.
-
-## 12. Next Validation Steps
-
-1. Add the survey response analysis, preserving anonymous respondent IDs and reporting actual counts.
-2. Test the proposed review flow with representative operators using non-sensitive cases.
-3. Observe whether operators identify missing facts and conflicts, and whether they can explain why a recommendation is supported.
-4. Compare complete task time and decision correctness with the existing workflow, including all verification and correction effort.
-5. Validate whether approval controls and decision history meet users' needs before adding operational integrations or automatic actions.
+[P01-01]: assets/research/evidence/p01_edhaaa_founder_01_consent_and_responsibilities.png
+[P01-02]: assets/research/evidence/p01_edhaaa_founder_02_customer_queries_and_ai_usage.png
+[P01-03]: assets/research/evidence/p01_edhaaa_founder_03_ai_limitations_and_refund_checks.png
+[P01-04]: assets/research/evidence/p01_edhaaa_founder_04_interview_closing_and_survey.png
+[P02-audio]: assets/research/interviews/p02_tripti_agarwal_iim_amritsar_placecom_interview.wav
+[P02-notes]: assets/research/interviews/interview_notes.md#p02
+[P03-notes]: assets/research/interviews/interview_notes.md#p03
+[all-notes]: assets/research/interviews/interview_notes.md
+[research-index]: assets/research/evidence_index.md
+[manifest]: assets/evidence_manifest.csv
+[survey]: assets/research/survey/survey_analysis.md
+[survey-zip]: assets/research/survey/ai_workflow_trust_original_export.zip
+[survey-raw]: assets/research/survey/ai_workflow_trust_original_responses.csv
+[survey-responses]: assets/research/survey/ai_workflow_trust_anonymized_responses.csv
+[survey-frequencies]: assets/research/survey/ai_workflow_trust_question_frequencies.csv

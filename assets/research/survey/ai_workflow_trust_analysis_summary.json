@@ -1,0 +1,70 @@
+{
+  "response_entries": 19,
+  "reported_work_ai_users": 18,
+  "no_prior_work_ai_use_ids": [
+    "S10"
+  ],
+  "collection_start": "2026-12-30T15:51:45+05:30",
+  "collection_end": "2026-12-30T21:28:41+05:30",
+  "missing_per_question": {
+    "Q01": 0,
+    "Q02": 0,
+    "Q03": 0,
+    "Q04": 0,
+    "Q05": 0,
+    "Q06": 0,
+    "Q07": 0,
+    "Q08": 0,
+    "Q09": 0,
+    "Q10": 0
+  },
+  "identical_full_records": 0,
+  "rounding": "Percentages use one decimal place; categories may not total exactly 100%.",
+  "key_metrics": {
+    "daily_or_several_times_weekly_tasks": {
+      "count": 10,
+      "denominator": 19,
+      "percentage": 52.6
+    },
+    "human_approval_every_action_or_exceptions": {
+      "count": 12,
+      "denominator": 19,
+      "percentage": 63.2
+    },
+    "prefer_manual_high_stakes": {
+      "count": 5,
+      "denominator": 19,
+      "percentage": 26.3
+    },
+    "automatic_execution_with_limits": {
+      "count": 1,
+      "denominator": 19,
+      "percentage": 5.3
+    },
+    "original_source_link": {
+      "count": 6,
+      "denominator": 19,
+      "percentage": 31.6
+    },
+    "verify_every_or_most_among_ai_users": {
+      "count": 9,
+      "denominator": 18,
+      "percentage": 50.0
+    },
+    "first_useful_result_under_two_minutes_among_ai_users": {
+      "count": 8,
+      "denominator": 18,
+      "percentage": 44.4
+    },
+    "inaccurate_answers_concern_among_ai_users": {
+      "count": 4,
+      "denominator": 18,
+      "percentage": 22.2
+    },
+    "more_than_three_weeks_still_using_among_ai_users": {
+      "count": 13,
+      "denominator": 18,
+      "percentage": 72.2
+    }
+  }
+}

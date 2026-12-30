@@ -1,0 +1,56 @@
+question_id,question,cohort,answer,count,denominator,percentage
+Q01,Which role best describes your current work?,all_exported_responses,Student club / placement / event coordination,6,19,31.6
+Q01,Which role best describes your current work?,all_exported_responses,None of these,6,19,31.6
+Q01,Which role best describes your current work?,all_exported_responses,Other repetitive work,4,19,21.1
+Q01,Which role best describes your current work?,all_exported_responses,Customer support / service,1,19,5.3
+Q01,Which role best describes your current work?,all_exported_responses,Finance / operations,1,19,5.3
+Q01,Which role best describes your current work?,all_exported_responses,Administrative work,1,19,5.3
+Q02,"How often do you handle repetitive support, admin or operations tasks?",all_exported_responses,Daily,5,19,26.3
+Q02,"How often do you handle repetitive support, admin or operations tasks?",all_exported_responses,Never,3,19,15.8
+Q02,"How often do you handle repetitive support, admin or operations tasks?",all_exported_responses,About once a week,3,19,15.8
+Q02,"How often do you handle repetitive support, admin or operations tasks?",all_exported_responses,Several times a week,5,19,26.3
+Q02,"How often do you handle repetitive support, admin or operations tasks?",all_exported_responses,Less often,3,19,15.8
+Q03,Which repetitive task takes the most time in your role?,all_exported_responses,Answering messages or tickets,5,19,26.3
+Q03,Which repetitive task takes the most time in your role?,all_exported_responses,Other / not applicable,4,19,21.1
+Q03,Which repetitive task takes the most time in your role?,all_exported_responses,Entering or reviewing data,6,19,31.6
+Q03,Which repetitive task takes the most time in your role?,all_exported_responses,Coordinating approvals or follow-ups,2,19,10.5
+Q03,Which repetitive task takes the most time in your role?,all_exported_responses,Checking requests against rules or policies,2,19,10.5
+Q04,How long have you used AI tools for work tasks?,all_exported_responses,More than 3 weeks and still using,13,19,68.4
+Q04,How long have you used AI tools for work tasks?,all_exported_responses,Less than one week,4,19,21.1
+Q04,How long have you used AI tools for work tasks?,all_exported_responses,Never used AI for work,1,19,5.3
+Q04,How long have you used AI tools for work tasks?,all_exported_responses,1–3 weeks,1,19,5.3
+Q05,How often do you verify AI-generated answers before using them at work?,all_exported_responses,Every time,6,19,31.6
+Q05,How often do you verify AI-generated answers before using them at work?,all_exported_responses,Most of the time,3,19,15.8
+Q05,How often do you verify AI-generated answers before using them at work?,all_exported_responses,Sometimes,7,19,36.8
+Q05,How often do you verify AI-generated answers before using them at work?,all_exported_responses,Rarely or never,3,19,15.8
+Q05,How often do you verify AI-generated answers before using them at work?,reported_work_ai_users,Every time,6,18,33.3
+Q05,How often do you verify AI-generated answers before using them at work?,reported_work_ai_users,Most of the time,3,18,16.7
+Q05,How often do you verify AI-generated answers before using them at work?,reported_work_ai_users,Sometimes,6,18,33.3
+Q05,How often do you verify AI-generated answers before using them at work?,reported_work_ai_users,Rarely or never,3,18,16.7
+Q06,What is the biggest reason you have reduced or stopped using AI for work?,all_exported_responses,Inaccurate or misleading answers,4,19,21.1
+Q06,What is the biggest reason you have reduced or stopped using AI for work?,all_exported_responses,I still use AI regularly,9,19,47.4
+Q06,What is the biggest reason you have reduced or stopped using AI for work?,all_exported_responses,Setup or learning takes too long,2,19,10.5
+Q06,What is the biggest reason you have reduced or stopped using AI for work?,all_exported_responses,Too much time spent double-checking,2,19,10.5
+Q06,What is the biggest reason you have reduced or stopped using AI for work?,all_exported_responses,Privacy or security concerns,2,19,10.5
+Q06,What is the biggest reason you have reduced or stopped using AI for work?,reported_work_ai_users,Inaccurate or misleading answers,4,18,22.2
+Q06,What is the biggest reason you have reduced or stopped using AI for work?,reported_work_ai_users,I still use AI regularly,8,18,44.4
+Q06,What is the biggest reason you have reduced or stopped using AI for work?,reported_work_ai_users,Setup or learning takes too long,2,18,11.1
+Q06,What is the biggest reason you have reduced or stopped using AI for work?,reported_work_ai_users,Too much time spent double-checking,2,18,11.1
+Q06,What is the biggest reason you have reduced or stopped using AI for work?,reported_work_ai_users,Privacy or security concerns,2,18,11.1
+Q07,How long did it take to get your first useful result from an AI tool at work?,all_exported_responses,Under 2 minutes,8,19,42.1
+Q07,How long did it take to get your first useful result from an AI tool at work?,all_exported_responses,2–10 minutes,7,19,36.8
+Q07,How long did it take to get your first useful result from an AI tool at work?,all_exported_responses,11–30 minutes,3,19,15.8
+Q07,How long did it take to get your first useful result from an AI tool at work?,all_exported_responses,More than 30 minutes,1,19,5.3
+Q07,How long did it take to get your first useful result from an AI tool at work?,reported_work_ai_users,Under 2 minutes,8,18,44.4
+Q07,How long did it take to get your first useful result from an AI tool at work?,reported_work_ai_users,2–10 minutes,7,18,38.9
+Q07,How long did it take to get your first useful result from an AI tool at work?,reported_work_ai_users,11–30 minutes,3,18,16.7
+Q08,"After an AI suggestion, what would help you decide whether to act on it?",all_exported_responses,A history of accurate results,3,19,15.8
+Q08,"After an AI suggestion, what would help you decide whether to act on it?",all_exported_responses,An easy way to edit and approve it,4,19,21.1
+Q08,"After an AI suggestion, what would help you decide whether to act on it?",all_exported_responses,A confidence or uncertainty indicator,4,19,21.1
+Q08,"After an AI suggestion, what would help you decide whether to act on it?",all_exported_responses,A link to the original policy or source,6,19,31.6
+Q08,"After an AI suggestion, what would help you decide whether to act on it?",all_exported_responses,None of these / not sure,2,19,10.5
+Q09,"For a high-stakes task such as a refund or payment, what level of AI control would you prefer?",all_exported_responses,"AI drafts, I review and approve every action",8,19,42.1
+Q09,"For a high-stakes task such as a refund or payment, what level of AI control would you prefer?",all_exported_responses,Not applicable / unsure,1,19,5.3
+Q09,"For a high-stakes task such as a refund or payment, what level of AI control would you prefer?",all_exported_responses,"AI handles routine cases, I approve exceptions",4,19,21.1
+Q09,"For a high-stakes task such as a refund or payment, what level of AI control would you prefer?",all_exported_responses,I prefer to do it manually,5,19,26.3
+Q09,"For a high-stakes task such as a refund or payment, what level of AI control would you prefer?",all_exported_responses,AI executes automatically within agreed limits,1,19,5.3
